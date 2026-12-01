@@ -1,6 +1,6 @@
 {
  "app": "GradTrack 2027",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "roles": [
   {
    "id": "sc-spm",
@@ -99,7 +99,7 @@
    "qual": "None",
    "notes": "The page contradicts itself on start year – confirm 2027 before applying.",
    "links": {},
-   "checked": "2026-11-25",
+   "checked": "2026-12-01",
    "loc": "33 Canada Square, E14",
    "why": "Markets role at a global bank; heavy competition.",
    "rank": 28
@@ -135,7 +135,7 @@
    "qual": "Not named",
    "notes": "Register now. The FCA allows one early-careers application in six months, so don't apply to FCA Regulatory if you want this one.",
    "links": {},
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "loc": "London, Leeds or Edinburgh",
    "why": "Regulator role built for accounting graduates – strong fit once it opens.",
    "rank": 65
@@ -206,7 +206,7 @@
    "qual": "Not stated",
    "notes": "Aon says UK graduate roles open in October; the only live posting today is in Guernsey.",
    "links": {},
-   "checked": "2026-11-22",
+   "checked": "2026-12-01",
    "loc": "London (check)",
    "why": "Large broker; watch for the opening.",
    "rank": 70
@@ -240,7 +240,7 @@
    "qual": "CIMA via Level 7 apprenticeship",
    "notes": "London, hybrid (50% office over four weeks). Right to work in UK for whole scheme; no Skilled Worker sponsorship.",
    "links": {},
-   "checked": "2026-11-25",
+   "checked": "2026-12-01",
    "loc": "London, hybrid",
    "why": "CIMA plus real London rotations.",
    "rank": 72
@@ -445,7 +445,7 @@
    "qual": "CFA / FRM encouraged",
    "notes": "Start month not stated – confirm it's after summer 2027.",
    "links": {},
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "loc": "London",
    "why": "Pensions insurer with a quantitative risk route and a long window.",
    "rank": 24.5
@@ -571,7 +571,7 @@
    "qual": "ICE chartership pathway",
    "notes": "No visa sponsorship.",
    "links": {},
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "rank": null,
    "why": "",
    "loc": "Brighton, Luton, Plymouth"
@@ -607,7 +607,7 @@
    "qual": "None",
    "notes": "Intakes through 2027 – pick one after you graduate. Visa sponsorship offered.",
    "links": {},
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "rank": null,
    "why": "",
    "loc": "London, Manchester, Cambridge"
@@ -641,7 +641,7 @@
    "qual": "None",
    "notes": "Needs UK right to work without sponsorship. Possible £2,000 relocation support.",
    "links": {},
-   "checked": "2026-11-27",
+   "checked": "2026-12-01",
    "rank": null,
    "why": "",
    "loc": "Crawley"
@@ -681,7 +681,7 @@
    "qual": "QTS and PGCE",
    "notes": "Needs right to work in the UK until August 2028. Apply through DfE (course code 1CS).",
    "links": {},
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "rank": null,
    "why": "",
    "loc": "Birmingham, London, Milton Keynes, Portsmouth, Hastings, Pontefract, Tunbridge Wells"
@@ -715,7 +715,7 @@
    "qual": "None",
    "notes": "All rotations are London-based.",
    "links": {},
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "rank": null,
    "why": "",
    "loc": "London"
@@ -849,7 +849,7 @@
    "qual": "None",
    "notes": "£1,200 a month housing allowance for the first six months.",
    "links": {},
-   "checked": "2026-10-24"
+   "checked": "2026-12-01"
   },
   {
    "id": "nnl-cei-design",
@@ -913,7 +913,7 @@
    "qual": "None",
    "notes": "Needs 5 years' UK residence and SC clearance eligibility.",
    "links": {},
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "reddie-grose-tm",
@@ -1016,38 +1016,7 @@
    "qual": "QTS + PGCE",
    "notes": "Apply via DfE (course code 1CS). PGCE fee via student loan.",
    "links": {},
-   "checked": "2026-11-26"
-  },
-  {
-   "id": "kennedys-bristol-grad-apprentice",
-   "emp": "Kennedys",
-   "title": "Bristol Graduate Apprenticeship (Professional Liability) 2027",
-   "url": "https://targetjobs.co.uk/jobs/bristol-2027-professional-liability-graduate-solicitor-apprenticeship-258845",
-   "src": "Bright Network",
-   "disciplines": [
-    "law"
-   ],
-   "area": "Law",
-   "cities": [
-    "Bristol"
-   ],
-   "start": "Not stated",
-   "dl": "2026-11-30",
-   "dlNote": "",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": null,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Law degree, or a non-law degree plus GDL/PGDL",
-   "qual": "CILEX Level 6 + SQE preparation (funded)",
-   "notes": "No visa sponsorship.",
-   "links": {},
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "graham-precon-commercial",
@@ -1379,7 +1348,7 @@
    "qual": "CIPS",
    "notes": "No visa sponsorship – you need the right to work in the UK.",
    "links": {},
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "asda-property",
@@ -1679,37 +1648,6 @@
    "checked": "2026-11-25"
   },
   {
-   "id": "stantec-structural-cardiff",
-   "emp": "Stantec",
-   "title": "Graduate Structural Engineer – Buildings – 2027",
-   "url": "https://www.gradcracker.com/hub/44/stantec/graduate-job/81927/graduate-structural-engineer-buildings-2027",
-   "src": "Gradcracker",
-   "disciplines": [
-    "engineering"
-   ],
-   "area": "Engineering",
-   "cities": [
-    "Cardiff"
-   ],
-   "start": "Jun–Sep 2027",
-   "dl": "2026-11-30",
-   "dlNote": "May close early",
-   "status": "open",
-   "salary": "Competitive",
-   "degreeMin": null,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Civil or structural engineering",
-   "qual": "None",
-   "notes": "4 office days a week. Needs unconditional UK right to work.",
-   "links": {},
-   "checked": "2026-11-14"
-  },
-  {
    "id": "greencore-eng",
    "emp": "Greencore",
    "title": "Engineering (Infrastructure & Utilities) Graduate Programme 2027",
@@ -1834,37 +1772,6 @@
    "checked": "2026-11-17"
   },
   {
-   "id": "kepak-marketing",
-   "emp": "Kepak",
-   "title": "Marketing Graduate Programme 2027 – UK",
-   "url": "https://apply.workable.com/kepak/jobs/view/B19BC403AA",
-   "src": "Kepak careers",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Marketing & media",
-   "cities": [
-    "Kirkham"
-   ],
-   "start": "6 Sep 2027",
-   "dl": "2026-11-30",
-   "dlNote": "Per TARGETjobs listing",
-   "status": "open",
-   "salary": "£29,500",
-   "degreeMin": null,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "All degree disciplines considered",
-   "qual": "None",
-   "notes": "Two-year rotation across category and marketing; travel to UK and Ireland sites.",
-   "links": {},
-   "checked": "2026-11-25"
-  },
-  {
    "id": "wtw-grad-programmes",
    "emp": "WTW",
    "title": "Graduate Programmes 2027 (Risk & Broking; Health, Wealth & Career incl. actuarial)",
@@ -1893,108 +1800,7 @@
    "qual": "None",
    "notes": "",
    "links": {},
-   "checked": "2026-11-25"
-  },
-  {
-   "id": "stantec-ecologist-newcastle",
-   "emp": "Stantec",
-   "title": "Graduate Ecologist (Environmental) – 2027",
-   "url": "https://www.gradcracker.com/hub/44/stantec/graduate-job/81947/graduate-ecologist-environmental-2027",
-   "src": "Gradcracker",
-   "disciplines": [
-    "sciences",
-    "humanities"
-   ],
-   "area": "Science & healthcare",
-   "cities": [
-    "Newcastle"
-   ],
-   "start": "Jun–Sep 2027",
-   "dl": "2026-11-30",
-   "dlNote": "",
-   "status": "open",
-   "salary": "Competitive",
-   "degreeMin": null,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Biology, zoology, ecology, geography or environmental science",
-   "qual": "CIEEM membership/chartership supported",
-   "notes": "4 office days a week. Needs indefinite UK right to work.",
-   "links": {},
-   "checked": "2026-11-26"
-  },
-  {
-   "id": "stantec-town-planner-newcastle",
-   "emp": "Stantec",
-   "title": "Graduate Town Planner – Community Development – 2027",
-   "url": "https://www.gradcracker.com/hub/44/stantec/graduate-job/82192/graduate-town-planner-community-development-2027",
-   "src": "Gradcracker",
-   "disciplines": [
-    "built-environment",
-    "humanities",
-    "social-sciences"
-   ],
-   "area": "Property & construction",
-   "cities": [
-    "Newcastle"
-   ],
-   "start": "Jun–Sep 2027",
-   "dl": "2026-11-30",
-   "dlNote": "May close early",
-   "status": "open",
-   "salary": "Competitive",
-   "degreeMin": null,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "RTPI-accredited degree",
-   "qual": "RTPI",
-   "notes": "",
-   "links": {},
-   "checked": "2026-11-26"
-  },
-  {
-   "id": "stantec-process-water-belfast",
-   "emp": "Stantec",
-   "title": "Graduate Process Engineer – Water – 2027",
-   "url": "https://www.gradcracker.com/hub/44/stantec/graduate-job/81998/graduate-process-engineer-water-2027",
-   "src": "Gradcracker",
-   "disciplines": [
-    "engineering",
-    "sciences"
-   ],
-   "area": "Engineering",
-   "cities": [
-    "Belfast",
-    "Newcastle"
-   ],
-   "start": "Jun–Sep 2027",
-   "dl": "2026-11-30",
-   "dlNote": "May close early",
-   "status": "open",
-   "salary": "Competitive",
-   "degreeMin": null,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Chemistry, chemical, environmental or process engineering",
-   "qual": "IChemE / CIWEM pathway",
-   "notes": "",
-   "links": {
-    "Belfast": "https://www.gradcracker.com/hub/44/stantec/graduate-job/81998/graduate-process-engineer-water-2027",
-    "Newcastle": "https://www.gradcracker.com/hub/44/stantec/graduate-job/81991/graduate-process-engineer-water-2027"
-   },
-   "checked": "2026-11-25"
+   "checked": "2026-12-01"
   },
   {
    "id": "greencore-food-tech",
@@ -2030,7 +1836,7 @@
    "qual": "None",
    "notes": "",
    "links": {},
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "greencore-manufacturing",
@@ -2069,7 +1875,7 @@
    "qual": "None",
    "notes": "Assessment day Feb 2027 in Spalding.",
    "links": {},
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "mars-supply-chain",
@@ -2282,7 +2088,7 @@
    "qual": "None",
    "notes": "Security clearance may be needed.",
    "links": {},
-   "checked": "2026-11-25"
+   "checked": "2026-12-01"
   },
   {
    "id": "lawsons-future-leaders",
@@ -2344,7 +2150,7 @@
    "dl": null,
    "dlNote": "Applications open in stages across January 2027 and may close early",
    "status": "soon",
-   "salary": "£32,000 + £2,000 joining bonus (rising to £39,000)",
+   "salary": "£32,000 + £2,000 joining bonus (rising to £40,000)",
    "degreeMin": "2:2",
    "ucasMin": null,
    "alevels": null,
@@ -2356,7 +2162,7 @@
    "qual": "None",
    "notes": "Site confirmed at the assessment centre. No visa sponsorship.",
    "links": {},
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   {
    "id": "ey-valuation",
@@ -2480,7 +2286,7 @@
    "dl": "2027-01-08",
    "dlNote": "",
    "status": "open",
-   "salary": "Not stated",
+   "salary": "£31,000 (regional offices) / £44,000 (London)",
    "degreeMin": null,
    "ucasMin": null,
    "alevels": null,
@@ -2492,7 +2298,7 @@
    "qual": "None",
    "notes": "Two years, four six-month seats in Business Services, Health or Marine. Law firms hire about two years ahead: apply now for a training contract that starts in 2029. You also need to pass the SQE first.",
    "links": {},
-   "checked": "2026-11-17"
+   "checked": "2026-12-01"
   },
   {
    "id": "weightmans-trainee-2028",
@@ -2847,7 +2653,7 @@
    "alevelSubject": null,
    "licence": false,
    "links": {},
-   "checked": "2026-11-28",
+   "checked": "2026-12-01",
    "id": "n12-unilever-uflp-marketing",
    "emp": "Unilever",
    "title": "Marketing Unilever Future Leaders Programme 2027",
@@ -2862,8 +2668,8 @@
    ],
    "start": "Sep 2027",
    "dl": null,
-   "dlNote": "applications open 30 Nov 2026",
-   "status": "soon",
+   "dlNote": "rolling – apply early (opened 30 Nov 2026)",
+   "status": "open",
    "salary": "£35,000",
    "degreeMin": null,
    "ucasMin": null,
@@ -2994,7 +2800,7 @@
    "qual": "None",
    "notes": "Security clearance (usually UK national or 5+ years' UK residence). No visa sponsorship. One application only, and no AI tools allowed on the application.",
    "links": {},
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   {
    "id": "n12b-mott-pm-social-infrastructure",
@@ -3104,7 +2910,7 @@
    "ucasMin": null,
    "licence": false,
    "links": {},
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "id": "irwin-mitchell-tc-lsfi-2029",
    "emp": "Irwin Mitchell",
    "title": "Training Contract within Legal Services for Individuals",
@@ -3266,7 +3072,7 @@
    "start": "Summer 2027",
    "dl": "2027-01-15",
    "dlNote": "Opens Tue 1 Dec 2026, closes Fri 15 Jan 2027",
-   "status": "soon",
+   "status": "open",
    "salary": "Not stated",
    "degreeMin": null,
    "ucasMin": null,
@@ -3279,7 +3085,7 @@
    "qual": "None",
    "notes": "2-year scheme rotating through AG Consulting, Innovation & Legal Technology, Managed Legal Services and Research & Knowledge Services.",
    "links": {},
-   "checked": "2026-11-18"
+   "checked": "2026-12-01"
   },
   {
    "id": "goldman-sachs-legal-new-analyst-birmingham",
@@ -3434,37 +3240,6 @@
    "checked": "2026-11-26"
   },
   {
-   "id": "ambition-institute-teacher-training-2027",
-   "emp": "Ambition Institute",
-   "title": "Graduate Teacher Training – England (September 2027)",
-   "url": "https://targetjobs.co.uk/jobs/graduate-teacher-training-england-249401",
-   "src": "TargetJobs (regional listings also for London, North West England, Yorkshire and the Humber)",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Teaching & social impact",
-   "cities": [
-    "UK-wide"
-   ],
-   "start": "Sep 2027",
-   "dl": "2026-11-30",
-   "dlNote": "",
-   "status": "open",
-   "salary": "Some salaried routes; otherwise up to £31,000 tuition funding; £35,000+ once qualified",
-   "degreeMin": null,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": 4,
-   "gcseEnglish": 4,
-   "licence": false,
-   "reqText": "Bachelor's degree with honours (no class stated); GCSE English & Maths grade 4/C (plus Science for Primary); some partners need a related degree/A-level",
-   "qual": "QTS",
-   "notes": "Train in a partner school in England near you; 11 months full time (part-time over 20 months may be available); no visa sponsorship.",
-   "links": {},
-   "checked": "2026-11-26"
-  },
-  {
    "id": "aon-actuarial-consulting-pensions-regional-leeds",
    "emp": "Aon",
    "title": "Aon Graduate Programme September 2027 - Actuarial Consulting - Pensions (Regional Locations)",
@@ -3504,7 +3279,7 @@
    "qual": "IFoA Fellowship (paid study leave and materials)",
    "notes": "London applicants must use Aon's separate London-only listing; office-based for the first 6 months, then at least 3–4 days a week in person.",
    "links": {},
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "loc": "Epsom, Glasgow, Leeds, St Albans"
   },
   {
@@ -3536,7 +3311,7 @@
    "qual": "PMI Level 6 Retirement Provisions Pathway",
    "notes": "Wealth Solutions (pensions) client management team; Leeds only.",
    "links": {},
-   "checked": "2026-11-23",
+   "checked": "2026-12-01",
    "loc": "Leeds"
   },
   {
@@ -3570,7 +3345,7 @@
    "qual": "None",
    "notes": "Hybrid (~50% office); may need to relocate; indefinite UK right to work needed, no visa sponsorship",
    "links": {},
-   "checked": "2026-11-25"
+   "checked": "2026-12-01"
   },
   {
    "id": "aviva-data-governance-privacy-2027",
@@ -3743,7 +3518,7 @@
    "reqText": "Not stated – no degree class or subject listed; must have right to work in UK without sponsorship",
    "qual": "Professional accreditation / chartership pathway (£2,500 bonus on chartered status)",
    "notes": "Nuclear sector; may need UKSV security clearance (can require 5+ years' UK residency); no visa sponsorship; one application per campaign; min 3 days/week in office or on site.",
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "links": {}
   },
   {
@@ -3780,7 +3555,7 @@
    "reqText": "No specific qualifications necessary (as stated)",
    "qual": "None",
    "notes": "3-year Unilever Future Leaders Programme; hybrid with min 3 days/week in one office (Blackfriars London, Kingston, Leeds, Port Sunlight, Burton, Colworth, Crumlin); 10–25% travel; one HR application only – first application considered.",
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "links": {}
   },
   {
@@ -3938,7 +3713,7 @@
    "qual": "None",
    "notes": "Two-year programme; ~3 days/week in office, live within commute; one pathway application only; indefinite UK right to work needed, no visa sponsorship",
    "links": {},
-   "checked": "2026-11-25"
+   "checked": "2026-12-01"
   },
   {
    "id": "o30d-marshall-wace-software-infrastructure-graduate-london",
@@ -4001,41 +3776,6 @@
    "notes": "",
    "checked": "2026-11-24",
    "links": {}
-  },
-  {
-   "id": "o31-pmg-graduate-leadership-media-marketing-london",
-   "emp": "PMG",
-   "title": "UK Graduate Leadership Programme - Media Marketing Track (July Start)",
-   "url": "https://job-boards.greenhouse.io/pmg/jobs/8882147002",
-   "src": "PMG careers site (Greenhouse)",
-   "disciplines": [
-    "business",
-    "creative"
-   ],
-   "area": "Marketing & media",
-   "cities": [
-    "London"
-   ],
-   "start": "Jul 2027 (must be ready to start by 5 Jul 2027)",
-   "dl": "2026-11-30",
-   "dlNote": "First phase of applications closes 30 Nov 2026",
-   "status": "open",
-   "salary": "Competitive Salary & Bonuses",
-   "degreeMin": null,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Bachelor's or master's completed Jul 2026–Jun 2027 in business, marketing, advertising, communication or related; Excel and AI-tool skills; degree class, UCAS, A-levels, GCSEs Not stated",
-   "qual": "None",
-   "notes": "On-site in London five days a week; no visa sponsorship; bonus-eligible plus £150/month commuter allowance.",
-   "links": {},
-   "checked": "2026-11-25",
-   "loc": null,
-   "why": null,
-   "rank": null
   },
   {
    "id": "o31-tiktok-creator-operations-graduate-london",
@@ -4101,7 +3841,7 @@
    "qual": "Investment Management Certificate (IMC)",
    "notes": "Two-year rotational programme (employee relations, talent, reward, talent acquisition); must be available to start 16 September 2027.",
    "links": {},
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "loc": null,
    "why": null,
    "rank": null
@@ -4172,71 +3912,6 @@
    "notes": "Strategy consultancy; intakes in Jan/Feb 2027 and Sep 2027 (state earliest start month); UK right to work must be confirmed.",
    "links": {},
    "checked": "2026-11-27"
-  },
-  {
-   "id": "n01b-university-of-birmingham-gmts-birmingham",
-   "emp": "University of Birmingham",
-   "title": "Graduate Management Training Scheme – September 2027 intake",
-   "url": "https://www.birmingham.ac.uk/jobs/gmts",
-   "src": "University of Birmingham careers site (official programme page)",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Public sector",
-   "cities": [
-    "Birmingham"
-   ],
-   "start": "Sep 2027",
-   "dl": null,
-   "dlNote": "Applications for the September 2027 intake 'will open soon' – register interest on the page",
-   "status": "soon",
-   "salary": "Not stated",
-   "degreeMin": null,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Not stated (page asks for 'ambitious and high calibre graduates'; no subject or grade criteria given)",
-   "qual": "None",
-   "notes": "Two-year rotational scheme in University Professional Services: three 4-month placements in year one (e.g. marketing, finance, student services, HR, academic departments), then one 12-month placement; based at Edgbaston.",
-   "links": {},
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "dhl-hr-specialist-2027",
-   "emp": "DHL Supply Chain",
-   "title": "HR Specialist Graduate Programme",
-   "url": "https://targetjobs.co.uk/jobs/hr-specialist-graduate-programme-248763",
-   "src": "TargetJobs",
-   "disciplines": [
-    "business",
-    "psychology",
-    "social-sciences",
-    "law"
-   ],
-   "area": "HR & people",
-   "cities": [
-    "UK-wide"
-   ],
-   "start": "Sep 2027",
-   "dl": "2026-11-30",
-   "dlNote": "",
-   "status": "open",
-   "salary": "£30,500 + £500 joining payment",
-   "degreeMin": "2:1",
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "2:1; HR, business, organisational/occupational psychology, sociology, social sciences or law preferred (other degrees considered)",
-   "qual": "None",
-   "notes": "3-year programme, nationwide placements – must relocate within commuting distance; full UK licence or able to travel independently between sites. Unrestricted UK right to work required.",
-   "links": {},
-   "checked": "2026-11-26"
   },
   {
    "id": "barnett-waddingham-investment-analyst-leeds",
@@ -4335,24 +4010,29 @@
    "qual": "None",
    "notes": "Two-year graduate development programme in the Water sector; hybrid; some evening/weekend event work",
    "links": {},
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "ey-risk-consulting-manchester",
    "emp": "EY",
-   "title": "Risk Consulting Graduate Programme - September 2027 intake",
-   "url": "https://www.gradcracker.com/hub/615/ey/graduate-job/84987/consulting-graduate-programmes-september-2027-intake",
-   "src": "Flexa (aggregator listing of EY UK posting; only source that could be read)",
+   "title": "Consulting Graduate Programmes - September 2027 intake (incl. Risk Consulting)",
+   "url": "https://targetjobs.co.uk/jobs/consulting-graduate-programmes-september-2027-intake-248719",
+   "src": "TargetJobs; Gradcracker listing of the same programme",
    "disciplines": [
     "any"
    ],
-   "area": "Insurance & risk",
+   "area": "Consulting",
    "cities": [
-    "Manchester"
+    "Manchester",
+    "Birmingham",
+    "Leeds",
+    "London",
+    "Bristol",
+    "Edinburgh"
    ],
    "start": "Sep 2027",
    "dl": null,
-   "dlNote": "no closing date stated – EY fills roles on a rolling basis and may close early",
+   "dlNote": "Rolling – closes once positions are filled (TargetJobs shows apply by 26 Dec 2026)",
    "status": "open",
    "salary": "Not stated",
    "degreeMin": null,
@@ -4364,9 +4044,9 @@
    "licence": false,
    "reqText": "Not stated on posting (only core skills listed: curiosity, analytical/systems thinking, digital/data/AI fluency, collaboration, ownership)",
    "qual": "Role-specific qualification (not named)",
-   "notes": "Two-year programme; 1–2 office days a week. Separate EY postings exist for Edinburgh, London and Northern Ireland.",
+   "notes": "Streams: Actuarial, Business, People, Risk and Technology Consulting. Two-year programme; 1–2 office days a week.",
    "links": {},
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   {
    "id": "barclays-uk-corporate-banking-leeds",
@@ -4401,7 +4081,7 @@
     "Leeds": "https://search.jobs.barclays/job/leeds/uk-corporate-banking-graduate-programme-2027-leeds/13015/100032501568",
     "Birmingham": "https://search.jobs.barclays/en/job/birmingham/uk-corporate-banking-graduate-programme-2027-birmingham/13015/100032500848"
    },
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "n05-aon-commercial-risk-reinsurance-broking",
@@ -4434,7 +4114,7 @@
    "qual": "CII Level 4 Diploma in Insurance (Go Further Apprenticeship, paid study leave)",
    "notes": "Commercial Risk roles in London, Glasgow or Liverpool; Reinsurance roles London only. First 6 months office-based, then at least 3-4 days a week face to face.",
    "links": {},
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   {
    "id": "n05-aon-commercial-risk-consulting-london",
@@ -4465,7 +4145,7 @@
    "qual": "CII Level 4 Diploma in Insurance (paid study leave)",
    "notes": "In person: first 6 months office-based, then at least 3-4 days a week face to face. Must show right to work in the UK throughout the role.",
    "links": {},
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   {
    "id": "n05-aon-catastrophe-modelling-london",
@@ -4502,7 +4182,7 @@
    "qual": "CII Level 4 Diploma in Insurance (Go Further Apprenticeship, paid study leave)",
    "notes": "Part of Aon Reinsurance. Assessment centres at the London office, usually from mid-January. Master's/PhD graduates welcome.",
    "links": {},
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "n05-aon-data-solutions-wealth-birmingham",
@@ -4538,38 +4218,7 @@
    "qual": "None",
    "notes": "Works in Aon's Wealth Solutions (pensions) business; SQL/Python taught on the programme. Assessment centre in the Birmingham office. A separate Glasgow posting exists.",
    "links": {},
-   "checked": "2026-11-28"
-  },
-  {
-   "degreeMin": null,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "links": {},
-   "checked": "2026-11-30",
-   "status": "open",
-   "id": "n07-grant-thornton-grants-audit-liverpool",
-   "emp": "Grant Thornton UK",
-   "title": "Grants Audit Graduate Programme (Autumn 2027) - Liverpool",
-   "url": "https://targetjobs.co.uk/jobs/grants-audit-graduate-programme-autumn-2027-liverpool-255929",
-   "src": "TargetJobs (Grant Thornton listing)",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Audit & accounting",
-   "cities": [
-    "Liverpool"
-   ],
-   "start": "Sep 2027",
-   "dl": "2026-11-30",
-   "dlNote": "",
-   "salary": "£34,250",
-   "reqText": "Not stated – 'flexible approach to academic entry requirements', judged alongside strengths and motivations",
-   "qual": "Funded professional qualification (typically ACA, ICAS, CFAB, AAT, ACCA, CIMA or DTS)",
-   "notes": "In person in Liverpool; £5,000 milestone bonus paid in two halves (on joining and on qualifying)."
+   "checked": "2026-12-01"
   },
   {
    "degreeMin": null,
@@ -4638,39 +4287,6 @@
    "notes": "Hybrid: at least 3 office days a week at London Blackfriars, Kingston or Port Sunlight (Wirral)."
   },
   {
-   "id": "n14a-computacenter-business-management-graduate-2027",
-   "emp": "Computacenter",
-   "title": "Business Management Graduate Programme 2027",
-   "url": "https://higherin.com/jobs/45019/computacenter/business-management-graduate-programme-2027",
-   "src": "Higherin (aggregator listing; employer page not checked)",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Operations & supply chain",
-   "cities": [
-    "London",
-    "Birmingham",
-    "Manchester"
-   ],
-   "start": "6 Sep 2027",
-   "dl": "2026-11-30",
-   "dlNote": "may close early if interest is high",
-   "status": "open",
-   "salary": "£33,000",
-   "degreeMin": null,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Degree in any subject, any classification (final-year students eligible); or no degree with 2–3 years' customer-facing experience; UCAS, A-levels, GCSEs not stated",
-   "qual": "None",
-   "notes": "Also lists Hatfield; two-day assessment centre at Hatfield HQ in Feb 2027. Roles span business management, customer service and IT service management.",
-   "links": {},
-   "checked": "2026-11-26"
-  },
-  {
    "id": "n14b-forvis-mazars-audit-data-transformation-manchester",
    "emp": "Forvis Mazars",
    "title": "Audit - Data Transformation - Graduate - Manchester - September 2027",
@@ -4730,7 +4346,7 @@
    "reqText": "Not stated on the 2027 page (the 2025-intake listing asked for a 2:1 and 120 UCAS points from three A-levels; Economist stream has specific degree requirements)",
    "qual": "None",
    "notes": "The 2027 page names no streams or locations. London and Leeds come from the last intake's listing (Risk, Data and Supervision streams in London or Leeds). Check when applications open on 7 Dec.",
-   "checked": "2026-11-28",
+   "checked": "2026-12-01",
    "links": {}
   },
   {
@@ -4859,7 +4475,7 @@
    "qual": "None",
    "notes": "Talent Solutions practice (workforce and market data analysis for client projects). In the office full-time for the first 6 months, then 3-4 days a week; in-person assessment centres in London from mid-January.",
    "links": {},
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   {
    "id": "n15b-sdn-nhs-procurement-graduate-2027",
@@ -5081,7 +4697,7 @@
    "reqText": "2:1 any subject from a UK university; 136 UCAS incl. Maths, a Science, Economics or Business Studies; GCSE English grade 6",
    "qual": "Chartered accountancy qualification (3-year programme)",
    "notes": "Rotations across corporate turnaround, M&A solutions, business valuations and global capital markets; online application, online assessment, in-person assessment centre.",
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "links": {
     "Leeds": "https://www.efinancialcareers.co.uk/jobs-UK-Leeds-Financial_Advisory_Graduate_Programme.id24996371",
     "Manchester": "https://www.efinancialcareers.co.uk/jobs-UK-Manchester-Financial_Advisory_Graduate_Programme.id24996318"
@@ -5150,71 +4766,6 @@
    "links": {}
   },
   {
-   "id": "n18b-deloitte-data-ai-consulting-leeds",
-   "emp": "Deloitte",
-   "title": "Data & AI Consulting - AI & Data - Full Time Graduate (Leeds)",
-   "url": "https://targetjobs.co.uk/jobs/data-ai-consulting-ai-data-full-time-graduate-258781",
-   "src": "TargetJobs (verified-employer listing; Deloitte's own posting not reachable)",
-   "disciplines": [
-    "computing",
-    "engineering",
-    "maths-physics",
-    "sciences"
-   ],
-   "area": "Data & analytics",
-   "cities": [
-    "Leeds"
-   ],
-   "start": "Sep 2027",
-   "dl": "2026-11-30",
-   "dlNote": "",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": "2:1",
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Minimum 2:1 in a STEM degree; must graduate by Sep 2027; UCAS/A-level/GCSE not stated",
-   "qual": "None",
-   "notes": "Hybrid working. Experience applying data/AI in study or work is recommended.",
-   "links": {},
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "n18b-forvis-mazars-tax-transfer-pricing-london",
-   "emp": "Forvis Mazars",
-   "title": "Tax - Tax Transfer Pricing Graduate Trainee - London - September 2027",
-   "url": "https://targetjobs.co.uk/jobs/tax-tax-transfer-pricing-graduate-trainee-london-september-2027-253163",
-   "src": "TargetJobs (Forvis Mazars Workday page could not be fetched)",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Tax",
-   "cities": [
-    "London"
-   ],
-   "start": "Sep 2027",
-   "dl": "2026-11-30",
-   "dlNote": "",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": "2:1",
-   "ucasMin": 112,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": 4,
-   "gcseEnglish": 4,
-   "licence": false,
-   "reqText": "2:1 achieved or predicted; 112 UCAS from top three A-levels/BTECs/Highers; GCSE Maths & English Language grade 4/C",
-   "qual": "ATT/CTA",
-   "notes": "In-person role in London; no prior tax knowledge needed.",
-   "links": {},
-   "checked": "2026-11-28"
-  },
-  {
    "id": "n19-schroders-cazenove-wealth-planning-2027",
    "emp": "Schroders (Cazenove Capital)",
    "title": "2027 Wealth Management (Wealth Planning) Graduate Programme",
@@ -5281,7 +4832,7 @@
    "qual": "ACA (fully funded)",
    "notes": "Covers Accounting Advisory Services, Sustainability Assurance, Controls Assurance and Transactions Assurance; hybrid working.",
    "links": {},
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "links": {},
@@ -5439,7 +4990,7 @@
    "qual": "Not stated",
    "notes": "Forensic accounting and investigations (incl. AI-powered investigations and regulatory requests). In person.",
    "links": {},
-   "checked": "2026-11-20"
+   "checked": "2026-12-01"
   },
   {
    "id": "n21b-mha-corporate-tax-manchester-london",
@@ -5509,7 +5060,7 @@
    "qual": "None",
    "notes": "One application only. Some roles need security clearance. No Skilled Worker visa sponsorship.",
    "links": {},
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   {
    "id": "n21b-lga-pathways-to-planning-2027",
@@ -5642,7 +5193,7 @@
    "reqText": "Not stated – 'flexible approach to academic entry requirements' (no degree class, UCAS, A-level or GCSE minimum given)",
    "qual": "Fully funded professional qualification (typically ACA, ICAS, CFAB, AAT, ACCA, CIMA or DTS)",
    "notes": "Job ID TRN27_188; rotates across Transactions Advisory, Forensics and Restructuring.",
-   "checked": "2026-11-28",
+   "checked": "2026-12-01",
    "links": {}
   },
   {
@@ -5704,7 +5255,7 @@
    "reqText": "Not stated – 'flexible approach to academic entry requirements' (no degree class, UCAS, A-level or GCSE minimum given)",
    "qual": "Fully funded professional qualification (typically ACA, ICAS, CFAB, AAT, ACCA, CIMA or DTS)",
    "notes": "Job ID TRN27_145.",
-   "checked": "2026-11-28",
+   "checked": "2026-12-01",
    "links": {}
   },
   {
@@ -5940,7 +5491,7 @@
    "reqText": "Not stated – firm takes a flexible approach to academic entry requirements, considered alongside strengths and motivations",
    "qual": "Fully funded professional qualification (e.g. ATT, CTA, ACA, ICAS, CFAB, ACCA, CIMA or DTS)",
    "notes": "Plus £5,000 milestone bonus (half on joining, half on qualifying); experience across several tax teams.",
-   "checked": "2026-11-28",
+   "checked": "2026-12-01",
    "links": {
     "London": "https://www.grantthornton.co.uk/careers/early-careers-job-search/tax-graduate-programme-autumn-2027---london_trn27_195/",
     "Manchester": "https://www.grantthornton.co.uk/careers/early-careers-job-search/tax-graduate-programme-autumn-2027---manchester_trn27_197/"
@@ -6255,37 +5806,6 @@
    "checked": "2026-11-26"
   },
   {
-   "id": "d26a-asda-finance-graduate-2027-leeds",
-   "emp": "Asda",
-   "title": "Finance Graduate Programme 2027",
-   "url": "https://www.brightnetwork.co.uk/graduate-jobs/asda/finance-graduate-programme-2027",
-   "src": "Bright Network (only source checked)",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Corporate finance",
-   "cities": [
-    "Leeds"
-   ],
-   "start": "Sep 2027",
-   "dl": null,
-   "dlNote": "No closing date stated – may close early",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": null,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Any degree discipline; no prior accounting knowledge or experience needed; degree class, UCAS, A-levels, GCSEs not stated",
-   "qual": "CIMA",
-   "notes": "3-year programme at Asda House, Leeds (min. 3 office days/week); no visa sponsorship.",
-   "links": {},
-   "checked": "2026-11-26"
-  },
-  {
    "id": "d26a-ey-operational-research-2027-london",
    "emp": "EY",
    "title": "Operational Research Graduate Programme - September 2027 intake",
@@ -6373,7 +5893,7 @@
    "qual": "None",
    "notes": "One application only (can't be changed); no Skilled Worker sponsorship; some roles need security clearance (usually UK national or 5+ yrs UK residence); no AI tools in application.",
    "links": {},
-   "checked": "2026-11-28",
+   "checked": "2026-12-01",
    "id": "d26b-mott-macdonald-climate-sustainability",
    "emp": "Mott MacDonald",
    "title": "2027 UK Graduate Climate and Sustainability Consultancy Career Path",
@@ -6556,7 +6076,7 @@
    "qual": "None",
    "notes": "Master's degree required. One application only (can't be changed); no Skilled Worker sponsorship; some roles need security clearance (usually UK national or 5+ yrs UK residence); no AI tools in application.",
    "links": {},
-   "checked": "2026-11-28",
+   "checked": "2026-12-01",
    "id": "d26b-mott-macdonald-technical-pm-buildings",
    "emp": "Mott MacDonald",
    "title": "2027 UK Graduate Technical Project Management Career Path: Buildings",
@@ -6639,7 +6159,7 @@
    "qual": "ACA",
    "notes": "UK, Commonwealth (with UK work rights) or EUSS-eligible EU/EEA/Swiss nationals only; no sponsorship. Newcastle posting also exists (£28,912).",
    "links": {},
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "d26c-haysmac-audit-associate-social-purpose-london",
@@ -6740,7 +6260,7 @@
    "qual": "Professional qualification, typically ACA, ICAS, CFAB, AAT, ACCA, CIMA or DTS (fully funded)",
    "notes": "Plus £5,000 milestone bonus (half on joining, half on qualifying).",
    "links": {},
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   {
    "id": "d27b-natwest-wealth-product-client-solutions-london",
@@ -6850,7 +6370,7 @@
    "qual": "None",
    "notes": "Hybrid, min 3 days/week at one of the listed offices (Port Sunlight is on the Wirral near Liverpool); travel 10–25%; only first application to one UFLP function is considered.",
    "links": {},
-   "checked": "2026-11-27"
+   "checked": "2026-12-01"
   },
   {
    "id": "d27c-unilever-uflp-finance",
@@ -6913,7 +6433,7 @@
    "qual": "ISACA AI Fundamentals Certificate then CISA (fully funded)",
    "notes": "3-year advisory programme; £5,000 milestone bonus (half on joining, half on qualifying); job ID TRN27_243.",
    "links": {},
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   {
    "id": "d27c-grant-thornton-brs-core-london",
@@ -7127,40 +6647,6 @@
    "links": {}
   },
   {
-   "id": "d28c-deloitte-gps-ai-data-manchester",
-   "emp": "Deloitte",
-   "title": "Security Cleared Government & Public Sector (GPS) - AI & Data - Full Time Graduate - Manchester",
-   "url": "https://targetjobs.co.uk/jobs/security-cleared-government-public-sector-gps-ai-data-full-time-graduate-manchester-258793",
-   "src": "TargetJobs (Deloitte verified listing); also on Higherin",
-   "disciplines": [
-    "computing",
-    "engineering",
-    "maths-physics",
-    "sciences"
-   ],
-   "area": "Data & analytics",
-   "cities": [
-    "Manchester"
-   ],
-   "start": "Sep 2027",
-   "dl": "2026-11-30",
-   "dlNote": "TargetJobs says apply by 30 Nov 2026; Higherin says no fixed deadline – may close early",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": "2:1",
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Min 2:1 in a STEM degree (obtained or in progress); graduated by Sep 2027; experience applying data/AI through education recommended",
-   "qual": "None",
-   "notes": "Must be eligible for SC security clearance (typically 5 years' continuous UK residency). Hybrid. A separate Bristol listing exists.",
-   "checked": "2026-11-30",
-   "links": {}
-  },
-  {
    "id": "n30a-informa-graduate-fellowship-scheme-uk",
    "emp": "Informa",
    "title": "Informa 2027 Graduate Fellowship Scheme",
@@ -7188,37 +6674,6 @@
    "reqText": "Minimum 2:1 (achieved or predicted), any academic background; previous work experience valued but not required; UCAS/A-level/GCSE not stated",
    "qual": "None",
    "notes": "2-year UK scheme with four 6-month placements (e.g. Marketing, Event Operations, Conference Production, Data Analytics, Customer Insights), one of them in an Informa hub outside the UK; in office at least 3 days a week. The posting names no UK office city and gives no start month.",
-   "checked": "2026-11-30",
-   "links": {}
-  },
-  {
-   "id": "n30b-forvis-mazars-tax-rd-birmingham",
-   "emp": "Forvis Mazars",
-   "title": "Tax - Tax Research & Development Graduate Trainee - Birmingham - September 2027",
-   "url": "https://targetjobs.co.uk/jobs/tax-tax-research-development-graduate-trainee-birmingham-september-2027-258887",
-   "src": "TargetJobs (employer-verified listing)",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Tax",
-   "cities": [
-    "Birmingham"
-   ],
-   "start": "Sep 2027",
-   "dl": "2026-11-30",
-   "dlNote": "Closes 30 Nov 2026 (today) – may close early",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": "2:1",
-   "ucasMin": 112,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": 4,
-   "gcseEnglish": 4,
-   "licence": false,
-   "reqText": "2:1 (achieved or predicted), any subject; 112 UCAS from top three A-levels or equivalent; GCSE Maths & English Language grade 4/C; context considered for exceptional circumstances",
-   "qual": "ATT/CTA",
-   "notes": "In-person role in the National Innovation Incentives team (R&D tax credits and Patent Box claims).",
    "checked": "2026-11-30",
    "links": {}
   },
@@ -7460,6 +6915,337 @@
    "notes": "Choose the September 2027 intake (April 2027 is too early for 2027 graduates). Separate posting from EY's 'Tax Graduate Programme - September 2027 intake'; this one adds Liverpool.",
    "checked": "2026-11-30",
    "links": {}
+  },
+  {
+   "id": "d01a-cgi-user-experience-graduate-multi",
+   "emp": "CGI",
+   "title": "User Experience Graduate - 2027",
+   "url": "https://targetjobs.co.uk/jobs/user-experience-graduate-2027-253551",
+   "src": "TargetJobs (also Higherin, Gradcracker)",
+   "disciplines": [
+    "any",
+    "psychology"
+   ],
+   "area": "Technology",
+   "cities": [
+    "London",
+    "Manchester",
+    "Leeds",
+    "Telford",
+    "Cardiff",
+    "Newcastle"
+   ],
+   "start": "2027",
+   "dl": "2026-12-12",
+   "dlNote": "TargetJobs shows 12 Dec 2026, Higherin shows 18 Dec 2026; may close early",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": "2:2",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Minimum 2:2 in any subject (some roles may require a 2:1 depending on the business unit); psychology or other research-intensive degrees named as well suited; UCAS/A-level/GCSE not stated",
+   "qual": "None",
+   "notes": "UK nationality required for security clearance; competitive salary plus £1,000 joining bonus; may need to travel to other UK locations",
+   "links": {},
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "d01a-pa-consulting-market-consumer-insights-london",
+   "emp": "PA Consulting",
+   "title": "2027 Graduate - Market & Consumer Insights",
+   "url": "https://www.gradcracker.com/hub/401/pa-consulting-group/graduate-job/86824/2027-graduate-market-and-consumer-insights",
+   "src": "Gradcracker",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Psychology & behavioural science",
+   "cities": [
+    "London"
+   ],
+   "start": "Autumn 2027",
+   "dl": null,
+   "dlNote": "ongoing – rolling",
+   "status": "open",
+   "salary": "£33,000",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Undergraduate degree essential; 'no specific prerequisites in terms of degree grade or specialism'; UCAS/A-level/GCSE not stated",
+   "qual": "None",
+   "notes": "Market and consumer research role; Victoria office 2-3 days a week; right to work in the UK required, no visa sponsorship",
+   "links": {},
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "d01a-wise-graduate-ux-researcher-london",
+   "emp": "Wise",
+   "title": "Graduate UX Researcher",
+   "url": "https://wise.jobs/job/graduate-ux-researcher-in-london-jid-4359",
+   "src": "Wise careers site",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Psychology & behavioural science",
+   "cities": [
+    "London"
+   ],
+   "start": "Sep 2027",
+   "dl": null,
+   "dlNote": "no closing date on Wise posting (still live with apply button); TargetJobs listing shows closed 28 Oct 2026 – apply ASAP",
+   "status": "open",
+   "salary": "£40,000",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Bachelor's or Master's, graduating 2027 or graduated 2026; good understanding of qualitative and quantitative research methods; no portfolio needed; class/UCAS/GCSE not stated",
+   "qual": "None",
+   "notes": "Wise says it wants social researchers; base salary plus new-hire and annual stock grants Wise's own posting is live; TargetJobs lists an earlier 28 Oct close – apply soon.",
+   "links": {},
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "d01a-ey-pas-integrated-workforce-mobility-london",
+   "emp": "EY",
+   "title": "People Advisory Services - Integrated Workforce Mobility Graduate Programme - September 2027 intake",
+   "url": "https://www.gradcracker.com/hub/615/ey/graduate-job/84574/people-advisory-services-integrated-workforce-mobility-graduate-programme-september-2027-intake",
+   "src": "Gradcracker",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Tax",
+   "cities": [
+    "London"
+   ],
+   "start": "Sep 2027",
+   "dl": null,
+   "dlNote": "ongoing – may close once filled",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Bachelor's degree; subject, class, UCAS and GCSE not stated",
+   "qual": "ATT",
+   "notes": "Part of EY People Advisory Services (mobile workforce tax and immigration)",
+   "links": {},
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "d01b-dunnhumby-customer-commercial-leadership-london",
+   "emp": "dunnhumby (Tesco)",
+   "title": "Graduate Associate – Customer & Commercial Leadership Programme",
+   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Graduate-Associate-Customer-Commercial-Leadership-Programme/221542",
+   "src": "Tesco careers site (job 221542)",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Marketing & media",
+   "cities": [
+    "London"
+   ],
+   "start": "Sep 2027",
+   "dl": "2027-01-21",
+   "dlNote": "",
+   "status": "open",
+   "salary": "£36,000",
+   "degreeMin": "2:2",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Predicted or achieved 2:2 Bachelor's degree (or equivalent), any subject; UCAS, A-levels and GCSEs not stated",
+   "qual": "None",
+   "notes": "24-month, 4-rotation programme across Tesco stores, Tesco Head Office and dunnhumby teams (Insight, Media, Price & Promotion, Range, Personalisation). Employed by dunnhumby. Based at Hammersmith (London) or Welwyn Garden City, 3 office days a week.",
+   "links": {},
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "d01c-ab-world-foods-supply-chain-graduate-manchester",
+   "emp": "AB World Foods",
+   "title": "Supply Chain - Graduate Role",
+   "url": "https://www.gradcracker.com/hub/1479/ab-world-foods/graduate-job/87119/supply-chain-graduate-role",
+   "src": "Gradcracker (only source found)",
+   "disciplines": [
+    "computing",
+    "engineering",
+    "maths-physics",
+    "sciences"
+   ],
+   "area": "Operations & supply chain",
+   "cities": [
+    "Manchester"
+   ],
+   "start": "Sep 2027",
+   "dl": "2026-12-09",
+   "dlNote": "",
+   "status": "open",
+   "salary": "£30,000",
+   "degreeMin": "2:2",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "2:2 or above in any STEM degree; UCAS, A-levels and GCSEs not stated",
+   "qual": "None",
+   "notes": "Based at the Leigh (Greater Manchester) site; 24-month scheme rotating through Manufacturing, Supply & Demand Planning, Technical and Procurement; £1,500 sign-on bonus; right to work required (current Student Visa holders eligible).",
+   "links": {},
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "d01c-ey-deal-analytics-birmingham",
+   "emp": "EY",
+   "title": "Analytics and AI - Deal Analytics Graduate Programme - September 2027 intake",
+   "url": "https://targetjobs.co.uk/jobs/analytics-and-ai-deal-analytics-graduate-programme-september-2027-intake-248729",
+   "src": "TargetJobs; requirements from Higherin and Gradcracker listings of the same role",
+   "disciplines": [
+    "computing",
+    "engineering",
+    "maths-physics",
+    "sciences"
+   ],
+   "area": "Data & analytics",
+   "cities": [
+    "Birmingham"
+   ],
+   "start": "Sep 2027",
+   "dl": null,
+   "dlNote": "Rolling – closes once positions are filled (TargetJobs shows apply by 26 Dec 2026)",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": 4,
+   "gcseEnglish": 4,
+   "licence": false,
+   "reqText": "Honours degree in Software Engineering, Computer Science, Maths, Data Science, Statistics or another STEM subject; three A-levels (grades not stated); GCSE English Language & Maths grade 4/C",
+   "qual": "Accountancy qualification (Higherin listing names ICAS)",
+   "notes": "Three-year programme in Strategy and Transactions using analytics and AI on deals.",
+   "links": {},
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "d01c-ey-technology-consulting-london-manchester",
+   "emp": "EY",
+   "title": "Technology Consulting Graduate Programme - September 2027 intake",
+   "url": "https://targetjobs.co.uk/jobs/technology-consulting-graduate-programme-september-2027-intake-248725",
+   "src": "TargetJobs; Gradcracker listing of the same role",
+   "disciplines": [
+    "computing",
+    "engineering",
+    "maths-physics",
+    "sciences"
+   ],
+   "area": "Technology",
+   "cities": [
+    "London",
+    "Manchester",
+    "Bristol",
+    "Edinburgh",
+    "Belfast",
+    "Derry"
+   ],
+   "start": "Sep 2027",
+   "dl": null,
+   "dlNote": "Rolling – closes once positions are filled (TargetJobs shows apply by 26 Dec 2026)",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Bachelor's degree, all STEM disciplines (Gradcracker); degree class, UCAS, A-levels and GCSEs not stated",
+   "qual": "None",
+   "notes": "",
+   "links": {},
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "d01c-arup-graduate-structural-engineer-liverpool",
+   "emp": "Arup",
+   "title": "Graduate Structural Engineer",
+   "url": "https://www.gradcracker.com/hub/169/arup/graduate-job/87998/graduate-structural-engineer",
+   "src": "Gradcracker (Arup job ID LIV00003L)",
+   "disciplines": [
+    "engineering",
+    "built-environment"
+   ],
+   "area": "Engineering",
+   "cities": [
+    "Liverpool"
+   ],
+   "start": "Sep 2027",
+   "dl": "2026-12-18",
+   "dlNote": "may close early",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": "2:1",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "2:1 or above in Civil, Structural, General or Architectural Engineering or Engineering Science; ICE- or IStructE-accredited course; UCAS, A-levels and GCSEs not stated",
+   "qual": "Chartered Engineer pathway",
+   "notes": "Academic transcript required with application; open to candidates with no more than 12 months' comparable full-time experience; full working rights required.",
+   "links": {},
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "d01c-dhl-supply-chain-logistics-specialist-uk",
+   "emp": "DHL Supply Chain",
+   "title": "Supply Chain & Logistics Specialist Graduate Programme",
+   "url": "https://targetjobs.co.uk/jobs/supply-chain-logistics-specialist-graduate-programme-248755",
+   "src": "TargetJobs",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Operations & supply chain",
+   "cities": [
+    "UK-wide"
+   ],
+   "start": "Sep 2027",
+   "dl": "2026-12-31",
+   "dlNote": "",
+   "status": "open",
+   "salary": "£30,500",
+   "degreeMin": "2:1",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "2:1 (achieved or predicted), any subject; full UK driving licence or able to travel independently to multiple sites; UCAS, A-levels and GCSEs not stated",
+   "qual": "None",
+   "notes": "Nationwide placements with a Midlands focus; must be willing to relocate to within commuting distance of each placement; 2–2.5 years; £500 joining payment; unrestricted UK right to work required.",
+   "links": {},
+   "checked": "2026-12-01"
   }
  ]
 }
