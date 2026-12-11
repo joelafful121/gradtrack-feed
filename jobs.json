@@ -1,6 +1,6 @@
 {
  "app": "GradTrack 2027",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "roles": [
   {
    "id": "sc-spm",
@@ -1040,37 +1040,6 @@
    "notes": "Up to 10% travel.",
    "links": {},
    "checked": "2026-11-24"
-  },
-  {
-   "id": "asda-buying",
-   "emp": "Asda",
-   "title": "Buying Graduate Programme 2027",
-   "url": "https://www.brightnetwork.co.uk/graduate-jobs/asda/buying-graduate-programme-2027",
-   "src": "Bright Network",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Retail & commercial",
-   "cities": [
-    "Leeds"
-   ],
-   "start": "Sep 2027",
-   "dl": "2026-12-10",
-   "dlNote": "",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": null,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Any degree subject",
-   "qual": "None",
-   "notes": "At least 3 days a week at Asda House, Leeds. No visa sponsorship – you need the right to work in the UK.",
-   "links": {},
-   "checked": "2026-12-09"
   },
   {
    "id": "asda-property",
@@ -2155,7 +2124,7 @@
    "qual": "Social work qualification (PGDip in year 1) then fully funded master's",
    "notes": "Children's social work with partner councils. Outside London you need a full UK driving licence and a car by Sep 2027. Must live in England from 1 Jul 2027 and have right to work/study incl. access to public funds to Sep 2030. One application per cohort.",
    "links": {},
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "id": "n12b-mott-civil-local-streets",
@@ -3263,7 +3232,7 @@
    "qual": "ACA",
    "notes": "Manchester version of the Industry & Services audit team (the Birmingham one is already listed).",
    "links": {},
-   "checked": "2026-12-09"
+   "checked": "2026-12-11"
   },
   {
    "id": "n15b-sdn-nhs-procurement-graduate-2027",
@@ -3431,37 +3400,6 @@
    "notes": "Three-year programme; separate listings per office.",
    "links": {},
    "checked": "2026-12-09"
-  },
-  {
-   "id": "deloitte-actuarial-insurance-manchester",
-   "emp": "Deloitte",
-   "title": "Actuarial - Actuarial Insurance - Full Time Graduate - Manchester",
-   "url": "https://targetjobs.co.uk/jobs/actuarial-actuarial-insurance-full-time-graduate-manchester-252637",
-   "src": "TargetJobs (Deloitte verified employer listing)",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Insurance & risk",
-   "cities": [
-    "Manchester"
-   ],
-   "start": "Sep 2027",
-   "dl": "2026-12-10",
-   "dlNote": "Deadline per TargetJobs listing; another aggregator listed 23 Oct 2026 – check Deloitte site before applying",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": "2:1",
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "2:1 any degree discipline, graduating by Sep 2027; A-level Maths encouraged but not required; UCAS/GCSE not stated",
-   "qual": "Actuarial qualification (IFoA Fellowship pathway)",
-   "notes": "Deloitte one-application-per-year policy; final assessment and induction in person; no Skilled Worker sponsorship.",
-   "checked": "2026-12-10",
-   "links": {}
   },
   {
    "id": "arch-insurance-technology-change-london",
@@ -3658,37 +3596,6 @@
    "reqText": "2027 university graduate with strong academic performance; subject, degree class, UCAS, A-levels, GCSEs not stated",
    "qual": "None",
    "notes": "Business consulting for pharma/biotech clients; hybrid, live within 45–60 min of London office; no visa sponsorship."
-  },
-  {
-   "id": "n20c-ey-forensic-services-london",
-   "emp": "EY",
-   "title": "Forensic Services Graduate Programme - September 2027 intake",
-   "url": "https://targetjobs.co.uk/jobs/forensic-services-graduate-programme-september-2027-intake-246573",
-   "src": "TargetJobs (EY verified listing; EY's own posting not reached)",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Corporate finance",
-   "cities": [
-    "London"
-   ],
-   "start": "Sep 2027",
-   "dl": "2026-12-10",
-   "dlNote": "",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": null,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Not stated",
-   "qual": "Not stated",
-   "notes": "Forensic accounting and investigations (incl. AI-powered investigations and regulatory requests). In person.",
-   "links": {},
-   "checked": "2026-12-10"
   },
   {
    "id": "n21b-mha-corporate-tax-manchester-london",
@@ -4075,50 +3982,6 @@
   },
   {
    "links": {},
-   "checked": "2026-12-10",
-   "licence": false,
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "id": "n25b-ey-assurance-graduate-programmes-2027-liverpool",
-   "emp": "EY",
-   "title": "Assurance Graduate Programmes - April and September 2027 intake",
-   "url": "https://targetjobs.co.uk/jobs/assurance-graduate-programmes-april-and-september-2027-intake-246583",
-   "src": "TargetJobs (EY verified); also Gradcracker",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Audit & accounting",
-   "cities": [
-    "Liverpool",
-    "London",
-    "Birmingham",
-    "Manchester",
-    "Aberdeen",
-    "Belfast",
-    "Bristol",
-    "Cambridge",
-    "Edinburgh",
-    "Glasgow",
-    "Luton",
-    "Newcastle",
-    "Reading",
-    "Derry"
-   ],
-   "start": "Sep 2027 (April 2027 intake also offered)",
-   "dl": "2026-12-10",
-   "dlNote": "may close early if volume is high (Gradcracker shows 'ongoing')",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": null,
-   "reqText": "Bachelor's degree; subject, class, UCAS and GCSE not stated (Gradcracker tags 'All STEM disciplines' but intro names finance, business, analytics and data)",
-   "qual": "Not stated",
-   "notes": "Umbrella for 7 areas (Audit, CCaSS, FAAS, Forensic, Extended Assurance, Technology Risk, Tech Risk – Data Assurance); choose the September intake for a post-graduation start"
-  },
-  {
-   "links": {},
    "checked": "2026-12-09",
    "licence": false,
    "ucasMin": null,
@@ -4266,7 +4129,7 @@
    "qual": "ACA (or ICAS CA in Scotland)",
    "notes": "Hybrid with travel to clients and seasonal busy periods; disciplines set to 'any' because the listing names no subject restriction.",
    "links": {},
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "id": "d26a-ey-operational-research-2027-london",
@@ -4594,37 +4457,6 @@
    "checked": "2026-12-09"
   },
   {
-   "id": "d26c-nao-graduate-audit-associate-aca-london",
-   "emp": "National Audit Office",
-   "title": "Graduate Audit Associate (ACA Training Scheme) September 2027 - London",
-   "url": "https://targetjobs.co.uk/jobs/graduate-audit-associate-aca-training-scheme-september-2027-london-251233",
-   "src": "TargetJobs (NAO verified employer)",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Audit & accounting",
-   "cities": [
-    "London"
-   ],
-   "start": "6 Sep 2027",
-   "dl": "2026-12-10",
-   "dlNote": "rolling – may close early",
-   "status": "open",
-   "salary": "£35,787",
-   "degreeMin": "2:1",
-   "ucasMin": 120,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "2:1 any subject (achieved or predicted); 120 UCAS from top three A-levels excl. General Studies (104 considered via contextual recruitment); not already under a training contract; GCSEs not stated",
-   "qual": "ACA",
-   "notes": "UK, Commonwealth (with UK work rights) or EUSS-eligible EU/EEA/Swiss nationals only; no sponsorship. Newcastle posting also exists (£28,912).",
-   "links": {},
-   "checked": "2026-12-09"
-  },
-  {
    "id": "d26c-haysmac-audit-associate-social-purpose-london",
    "emp": "HaysMac (haysmacintyre)",
    "title": "Audit Associate (Social Purpose) – Graduate Scheme, September 2027",
@@ -4692,7 +4524,7 @@
    "qual": "ACA (or CA in Scotland), fully funded",
    "notes": "Hybrid working; separate city-specific KPMG tax listings (e.g. Leeds) closed 25 Nov.",
    "links": {},
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "id": "d27b-natwest-wealth-product-client-solutions-london",
@@ -5045,7 +4877,7 @@
    "reqText": "No set minimum degree class; a strong foundation in Python coding is required",
    "qual": "None",
    "notes": "Two-year scheme. Pick one office and work there at least 2 days a week. No visa sponsorship.",
-   "checked": "2026-12-09",
+   "checked": "2026-12-11",
    "links": {
     "Leeds": "https://targetjobs.co.uk/jobs/cyber-security-engineer-graduate-scheme-leeds-239693"
    }
@@ -5243,7 +5075,7 @@
     "Newcastle"
    ],
    "start": "2027",
-   "dl": "2026-12-12",
+   "dl": "2026-12-26",
    "dlNote": "TargetJobs shows 12 Dec 2026, Higherin shows 18 Dec 2026; may close early",
    "status": "open",
    "salary": "Not stated",
@@ -5258,7 +5090,7 @@
    "qual": "None",
    "notes": "UK nationality required for security clearance; competitive salary plus £1,000 joining bonus; may need to travel to other UK locations",
    "links": {},
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "id": "d01a-pa-consulting-market-consumer-insights-london",
@@ -5624,7 +5456,7 @@
     "Leeds": "https://targetjobs.co.uk/jobs/leeds-software-engineering-graduate-programme-2027-2028-261803",
     "Manchester": "https://www.gradcracker.com/hub/269/accenture/graduate-job/85139/manchester-software-engineering-graduate-programme-2027-2028"
    },
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "id": "d02b-accenture-technology-analyst-birmingham",
@@ -6107,11 +5939,12 @@
    ],
    "area": "Audit & accounting",
    "cities": [
-    "Leeds"
+    "Leeds",
+    "Manchester"
    ],
    "start": "Sep 2027",
    "dl": "2026-12-26",
-   "dlNote": "",
+   "dlNote": "Leeds posting closes 26 Dec; Manchester posting closes 28 Dec 2026",
    "status": "open",
    "salary": "Not stated",
    "degreeMin": "2:1",
@@ -6124,8 +5957,11 @@
    "reqText": "2:1 (achieved or predicted); 112 UCAS from top three Level 3 quals; GCSE Maths & English Language grade 4/C; exceptional circumstances considered",
    "qual": "ACA",
    "notes": "Public Sector Audit team (central government, local authorities, police/fire, NHS); no prior audit experience needed.",
-   "links": {},
-   "checked": "2026-12-04",
+   "links": {
+    "Leeds": "https://targetjobs.co.uk/jobs/audit-public-sector-graduate-leeds-september-2027-253101",
+    "Manchester": "https://targetjobs.co.uk/jobs/audit-public-sector-graduate-september-2027-258897"
+   },
+   "checked": "2026-12-11",
    "loc": null,
    "why": null,
    "rank": null
@@ -7559,6 +7395,136 @@
    "notes": "27-month programme across the Lloyd's Corporation and market (City of London); one application per person per season. Start month not stated.",
    "checked": "2026-12-10",
    "links": {}
+  },
+  {
+   "id": "d11a-midland-heart-business-strategy-birmingham",
+   "emp": "Midland Heart",
+   "title": "Business Strategy Graduate 2027",
+   "url": "https://www.brightnetwork.co.uk/graduate-jobs/midland-heart/business-strategy-graduate-birmingham-2027-at4n",
+   "src": "Bright Network (only source checked)",
+   "disciplines": [
+    "computing",
+    "engineering",
+    "maths-physics",
+    "sciences"
+   ],
+   "area": "Teaching & social impact",
+   "cities": [
+    "Birmingham"
+   ],
+   "start": "Sep 2027",
+   "dl": "2027-01-04",
+   "dlNote": "may close early if high volume of applications",
+   "status": "open",
+   "salary": "£30,000",
+   "degreeMin": "2:1",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Final-year students or recent graduates with a 2:1+ in a STEM subject; UCAS/A-levels/GCSEs not stated",
+   "qual": "None",
+   "notes": "2.5-year programme in Strategic Planning & Performance at a social housing provider (~70,000 tenants), with rotations through housing operations.",
+   "links": {},
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "d11a-uob-graduate-leadership-development-birmingham",
+   "emp": "University of Birmingham",
+   "title": "Graduate Leadership Development Scheme (GLDS) – September 2027",
+   "url": "https://www.brightnetwork.co.uk/graduate-jobs/university-of-birmingham/graduate-leadership-trainee-birmingham-2027-asvh",
+   "src": "Bright Network; University of Birmingham careers pages (birmingham.ac.uk/jobs/glds)",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Public sector",
+   "cities": [
+    "Birmingham"
+   ],
+   "start": "Sep 2027",
+   "dl": null,
+   "dlNote": "Closing date not stated on Bright Network or UoB pages; online info sessions 16 Dec 2026, 15 Jan and 8 Feb 2027 – check vacancy",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": "2:1",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "At least a 2:1 first degree in any subject, most recent degree completed/expected 1 Jan 2024 – 1 Aug 2027; UCAS/A-levels/GCSEs not stated",
+   "qual": "None",
+   "notes": "Two-year fixed-term contract (Sep 2027–Sep 2029), three placements in university professional services on Edgbaston campus 4–5 days/week; no Skilled Worker visa sponsorship.",
+   "links": {},
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "d11b-schroders-wealth-transformation-london",
+   "emp": "Schroders",
+   "title": "Wealth Management (Transformation) Graduate Programme",
+   "url": "https://targetjobs.co.uk/jobs/wealth-management-transformation-graduate-programme-261125",
+   "src": "TargetJobs (only source found; employer ATS not reachable)",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Asset & wealth management",
+   "cities": [
+    "London"
+   ],
+   "start": "16 Sep 2027",
+   "dl": null,
+   "dlNote": "No closing date stated – apply now (listing updated 25 Nov 2026)",
+   "status": "open",
+   "salary": "£45,000",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Honours degree or equivalent, any subject; predicted grades accepted; final-year or already graduated; no prior change or wealth experience needed",
+   "qual": "Investment Advice Diploma (IAD)",
+   "notes": "Two-year programme in Wealth Transformation (business architecture, strategic design, business analysis, project management) within Schroders Wealth Management.",
+   "links": {},
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "d11b-aon-insurance-actuarial-consulting-cts-london",
+   "emp": "Aon",
+   "title": "Aon Graduate Programme 2027 - Insurance Actuarial Consulting - CTS",
+   "url": "https://targetjobs.co.uk/jobs/aon-graduate-programme-2027-insurance-actuarial-consulting-cts-258657",
+   "src": "TargetJobs",
+   "disciplines": [
+    "computing",
+    "maths-physics",
+    "engineering",
+    "sciences"
+   ],
+   "area": "Technology",
+   "cities": [
+    "London"
+   ],
+   "start": "Sep 2027",
+   "dl": "2027-01-04",
+   "dlNote": "",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": "2:1",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "2:1 (achieved or on track) in Computer Science, Software Engineering, IT, Maths or related STEM subject; interest in cloud (Azure/AWS) and DevOps; UCAS/A-levels/GCSEs not stated",
+   "qual": "None",
+   "notes": "Cloud & Technology Services role inside Aon's Insurance Actuarial Consulting practice; office-based for first 6 months, then 3–4 days a week in office/with clients; must have UK right to work for the whole role.",
+   "links": {},
+   "checked": "2026-12-11"
   }
  ]
 }
