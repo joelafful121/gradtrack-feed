@@ -8900,37 +8900,6 @@
    "checked": "2026-12-17"
   },
   {
-   "id": "menzies-tra",
-   "emp": "Menzies",
-   "title": "Graduate Programme 2027 - Technology Risk Auditing",
-   "url": "https://www.brightnetwork.co.uk/graduate-jobs/menzies-llp/copy-of-technology-risk-audit-trainee",
-   "src": "Bright Network (employer Pinpoint page not found in search)",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Audit & accounting",
-   "cities": [
-    "Manchester"
-   ],
-   "start": "2027 intake (month not stated)",
-   "dl": null,
-   "dlNote": "Rolling deadline",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": "2:2",
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": 4,
-   "gcseEnglish": 4,
-   "licence": false,
-   "reqText": "2:2 any subject; 2 A-levels at A-C plus one other A-level or equivalent; 5 GCSEs 9-4/A*-C incl. Maths & English Language; UCAS Not stated",
-   "qual": "CISA",
-   "notes": "Listing gives Manchester as location (lead said London).",
-   "links": {},
-   "checked": "2026-12-17"
-  },
-  {
    "id": "menzies-raa",
    "emp": "Menzies",
    "title": "Graduate Programme 2027 - ACCA / CIA - Risk Assurance and Advisory",
@@ -8974,7 +8943,7 @@
     "accounting-finance",
     "business"
    ],
-   "area": "Property & construction",
+   "area": "Tax",
    "cities": [
     "London"
    ],
@@ -9058,37 +9027,6 @@
    "reqText": "Degree in any subject; degree class, UCAS, A-level, GCSE not stated",
    "qual": "Chartered accountancy qualification",
    "notes": "Two-year graduate programme; candidates should want to pursue a chartered accountancy qualification.",
-   "links": {},
-   "checked": "2026-12-17"
-  },
-  {
-   "id": "ion-lda",
-   "emp": "ION Group",
-   "title": "Rotational Analyst, 2027 Leadership Development Program, London",
-   "url": "https://jobs.lever.co/ion/844b876a-a724-470d-844c-4f9ca989bba1",
-   "src": "ION careers (Lever)",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Technology",
-   "cities": [
-    "London"
-   ],
-   "start": "2027 intake (month not stated)",
-   "dl": null,
-   "dlNote": "Rolling – applications reviewed on a rolling basis",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": "2:1",
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "2:1 or above, graduating 2027; STEM, Business or Economics preferred (or demonstrable interest in finance/technology); UCAS, A-level, GCSE not stated",
-   "qual": "None",
-   "notes": "On-site in London; online verbal & numerical tests must be done within 4 days, then video interview and assessment day.",
    "links": {},
    "checked": "2026-12-17"
   }
