@@ -7601,7 +7601,8 @@
    ],
    "area": "Insurance & risk",
    "cities": [
-    "Manchester"
+    "Manchester",
+    "London"
    ],
    "start": "2027",
    "dl": null,
@@ -7618,8 +7619,11 @@
    "reqText": "BA/BSc in any subject; class, UCAS, A-levels, GCSEs not stated; no insurance experience needed",
    "qual": "Cert CII",
    "notes": "Two-year commercial underwriting programme. Open to recent graduates with up to 2 years' experience; the posting gives no exact start date.",
-   "links": {},
-   "checked": "2026-12-15"
+   "links": {
+    "London": "https://www.brightnetwork.co.uk/graduate-jobs/chubb/international-associate-program-london-2027-aszd",
+    "Manchester": "https://www.brightnetwork.co.uk/graduate-jobs/chubb/international-associate-program-manchester-2027-at11"
+   },
+   "checked": "2026-12-17"
   },
   {
    "id": "d15b-arcadis-graduate-project-manager-leeds",
@@ -8799,6 +8803,292 @@
    "reqText": "Predicted or achieved 2:1 in a STEM subject; graduating 2025–2027; hands-on SQL, Python or R; no work experience required",
    "qual": "None",
    "notes": "12-month programme; at least 3 office days a week in London. You can choose a September 2027 start, so the posting fits the tracker; a March 2027 start is also offered.",
+   "links": {},
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "ctm-fl",
+   "emp": "Compare the Market",
+   "title": "Future Leader Graduate Programme 2027",
+   "url": "https://www.brightnetwork.co.uk/graduate-jobs/comparethemarketcom/future-leader-graduate-programme-2027-aszh",
+   "src": "Bright Network (deadline); TargetJobs listing of same programme gives Sep 2027 start",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Retail & commercial",
+   "cities": [
+    "London"
+   ],
+   "start": "Sep 2027",
+   "dl": "2026-12-21",
+   "dlNote": "Listed as closing soon",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": "2:1",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Minimum 2:1 or equivalent academic background; subjects, UCAS, A-levels, GCSEs Not stated",
+   "qual": "None",
+   "notes": "Can be based in London or Peterborough.",
+   "links": {},
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "christies-gtp",
+   "emp": "Christie's",
+   "title": "Graduate Training Programme - EMEA - 2027 Intake",
+   "url": "https://targetjobs.co.uk/jobs/graduate-training-programme-emea-2027-intake-264515",
+   "src": "TargetJobs",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Retail & commercial",
+   "cities": [
+    "London"
+   ],
+   "start": "Sep 2027",
+   "dl": "2026-12-31",
+   "dlNote": "",
+   "status": "open",
+   "salary": "£30,000",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Bachelor's degree or higher (any subject) by Sep 2027; fluent English; degree class, UCAS, A-levels, GCSEs Not stated",
+   "qual": "None",
+   "notes": "12-month programme; hybrid. Commercial/business plus art history background preferred; additional language preferable.",
+   "links": {},
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "menzies-nfp",
+   "emp": "Menzies",
+   "title": "Graduate Programme 2027 - NFP Audit & Assurance",
+   "url": "https://www.brightnetwork.co.uk/graduate-jobs/menzies-llp/graduate-programme-2027-nfp-audit-assurance-1",
+   "src": "Bright Network",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Audit & accounting",
+   "cities": [
+    "London"
+   ],
+   "start": "2027 intake (month not stated)",
+   "dl": null,
+   "dlNote": "Rolling deadline",
+   "status": "open",
+   "salary": "£32,000",
+   "degreeMin": "2:2",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": 4,
+   "gcseEnglish": 4,
+   "licence": false,
+   "reqText": "2:2 any subject; 2 A-levels at A-C plus one other A-level or equivalent; 5 GCSEs 9-4/A*-C incl. Maths & English Language; UCAS Not stated",
+   "qual": "ACA",
+   "notes": "",
+   "links": {},
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "menzies-tra",
+   "emp": "Menzies",
+   "title": "Graduate Programme 2027 - Technology Risk Auditing",
+   "url": "https://www.brightnetwork.co.uk/graduate-jobs/menzies-llp/copy-of-technology-risk-audit-trainee",
+   "src": "Bright Network (employer Pinpoint page not found in search)",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Audit & accounting",
+   "cities": [
+    "Manchester"
+   ],
+   "start": "2027 intake (month not stated)",
+   "dl": null,
+   "dlNote": "Rolling deadline",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": "2:2",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": 4,
+   "gcseEnglish": 4,
+   "licence": false,
+   "reqText": "2:2 any subject; 2 A-levels at A-C plus one other A-level or equivalent; 5 GCSEs 9-4/A*-C incl. Maths & English Language; UCAS Not stated",
+   "qual": "CISA",
+   "notes": "Listing gives Manchester as location (lead said London).",
+   "links": {},
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "menzies-raa",
+   "emp": "Menzies",
+   "title": "Graduate Programme 2027 - ACCA / CIA - Risk Assurance and Advisory",
+   "url": "https://www.brightnetwork.co.uk/graduate-jobs/menzies-llp/graduate-programme-2027-acca-cia-risk-assurance-and-advisory",
+   "src": "Bright Network",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Audit & accounting",
+   "cities": [
+    "London"
+   ],
+   "start": "2027 intake (month not stated)",
+   "dl": null,
+   "dlNote": "Rolling deadline",
+   "status": "open",
+   "salary": "£32,000",
+   "degreeMin": "2:2",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": 4,
+   "gcseEnglish": 4,
+   "licence": false,
+   "reqText": "2:2 any subject; 2 A-levels at A-C plus one other A-level or equivalent; 5 GCSEs 9-4/A*-C incl. Maths & English Language; UCAS Not stated",
+   "qual": "ACCA or CIA",
+   "notes": "",
+   "links": {},
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "tt-ca",
+   "emp": "Turner & Townsend",
+   "title": "Graduate Programme 2027 - Capital Allowances",
+   "url": "https://www.gradcracker.com/hub/686/turner-and-townsend/graduate-job/83131/graduate-programme-2027-capital-allowances",
+   "src": "Gradcracker",
+   "disciplines": [
+    "built-environment",
+    "maths-physics",
+    "economics",
+    "accounting-finance",
+    "business"
+   ],
+   "area": "Property & construction",
+   "cities": [
+    "London"
+   ],
+   "start": "2027 intake (month not stated)",
+   "dl": null,
+   "dlNote": "Ongoing – rolling",
+   "status": "open",
+   "salary": "Competitive + benefits",
+   "degreeMin": "2:1",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "2:1 (achieved or on track); RICS-accredited QS/Real Estate degree or conversion, or Maths, Economics, Finance, Tax or Business Studies; UCAS, A-levels, GCSEs Not stated",
+   "qual": "RICS APC (Taxation Allowances pathway)",
+   "notes": "Capital allowances (tax) work; some regional roles may need driving, not stated for this London role.",
+   "links": {},
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "fidelity-gc",
+   "emp": "Fidelity International",
+   "title": "General Counsel Graduate Programme 2027 – London",
+   "url": "https://targetjobs.co.uk/jobs/general-counsel-graduate-253311",
+   "src": "TargetJobs (employer apply site: careers.fidelityinternational.com)",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Asset & wealth management",
+   "cities": [
+    "London",
+    "Kingswood"
+   ],
+   "start": "2027 intake (month not stated)",
+   "dl": "2026-12-20",
+   "dlNote": "Closes 20 Dec 2026 11:55pm; rolling recruitment – may close early",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Graduating in 2027 (Bachelor's or Master's), any subject; degree class, UCAS, A-level, GCSE not stated",
+   "qual": "Not stated",
+   "notes": "Four six-month placements; assessment centres January 2027; must have UK right to work at point of application.",
+   "links": {},
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "ofcom-fa",
+   "emp": "Ofcom",
+   "title": "Finance Analyst Graduate 2027",
+   "url": "https://www.brightnetwork.co.uk/graduate-jobs/ofcom/finance-analyst-graduate",
+   "src": "Bright Network (Ofcom graduate programme page also checked)",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Audit & accounting",
+   "cities": [
+    "London",
+    "Manchester",
+    "Edinburgh"
+   ],
+   "start": "2027 intake (month not stated on posting; Ofcom programme page says next intake starts in November)",
+   "dl": "2027-01-08",
+   "dlNote": "",
+   "status": "open",
+   "salary": "£32,000",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Degree in any subject; degree class, UCAS, A-level, GCSE not stated",
+   "qual": "Chartered accountancy qualification",
+   "notes": "Two-year graduate programme; candidates should want to pursue a chartered accountancy qualification.",
+   "links": {},
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "ion-lda",
+   "emp": "ION Group",
+   "title": "Rotational Analyst, 2027 Leadership Development Program, London",
+   "url": "https://jobs.lever.co/ion/844b876a-a724-470d-844c-4f9ca989bba1",
+   "src": "ION careers (Lever)",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Technology",
+   "cities": [
+    "London"
+   ],
+   "start": "2027 intake (month not stated)",
+   "dl": null,
+   "dlNote": "Rolling – applications reviewed on a rolling basis",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": "2:1",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "2:1 or above, graduating 2027; STEM, Business or Economics preferred (or demonstrable interest in finance/technology); UCAS, A-level, GCSE not stated",
+   "qual": "None",
+   "notes": "On-site in London; online verbal & numerical tests must be done within 4 days, then video interview and assessment day.",
    "links": {},
    "checked": "2026-12-17"
   }
