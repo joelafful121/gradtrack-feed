@@ -1,6 +1,6 @@
 {
  "app": "GradTrack 2027",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "roles": [
   {
    "id": "sc-spm",
@@ -907,7 +907,7 @@
    "qual": "None",
    "notes": "At least 3 days a week at Asda House, Leeds. No visa sponsorship – you need the right to work in the UK.",
    "links": {},
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "eet-retail",
@@ -1132,7 +1132,7 @@
    "qual": "CILT-endorsed programme",
    "notes": "No visa sponsorship.",
    "links": {},
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "lga-impact-29",
@@ -1919,7 +1919,7 @@
    "reqText": "2:1 degree (subject not stated); no A-level/UCAS/GCSE requirement stated",
    "qual": "Solicitor qualification (training contract)",
    "notes": "Law firm recruiting two years ahead: training contract starts Sep 2029. 14 trainee places; £33,000 in year 2, £53,000 on qualification.",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "links": {}
   },
   {
@@ -3351,7 +3351,7 @@
    "qual": "None",
    "notes": "",
    "links": {},
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "d26a-capgemini-engineering-associate-consultant-2027",
@@ -4114,7 +4114,7 @@
    "qual": "None",
    "notes": "UK nationality required for security clearance; competitive salary plus £1,000 joining bonus; may need to travel to other UK locations",
    "links": {},
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "d01a-pa-consulting-market-consumer-insights-london",
@@ -4791,7 +4791,7 @@
     "Reading": "https://www.gradcracker.com/hub/301/deloitte/graduate-job/85260/graduate-tax-consulting",
     "Belfast": "https://www.gradcracker.com/hub/301/deloitte/graduate-job/84265/graduate-tax-consulting"
    },
-   "checked": "2026-12-16",
+   "checked": "2026-12-18",
    "loc": null,
    "why": null,
    "rank": null
@@ -5666,7 +5666,7 @@
    "qual": "None",
    "notes": "Joins the London strategic planning (urban/masterplanning) consultancy team; full UK right to work required – no visa sponsorship for graduate roles.",
    "links": {},
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   {
    "id": "d08c-cgi-technical-graduate-data-analysis-data-science-2027",
@@ -6025,7 +6025,7 @@
    "reqText": "Not stated",
    "qual": "Not stated",
    "notes": "Law firms hire about two years ahead – this training contract starts in 2029. Only one Manchester training contract available.",
-   "checked": "2026-12-16",
+   "checked": "2026-12-18",
    "links": {}
   },
   {
@@ -7316,43 +7316,6 @@
    "checked": "2026-12-16"
   },
   {
-   "id": "d15a-deloitte-it-audit-manchester",
-   "emp": "Deloitte",
-   "title": "Technology (IT Audit) - Full Time Graduate - Manchester",
-   "url": "https://targetjobs.co.uk/jobs/technology-it-audit-full-time-graduate-manchester-263223",
-   "src": "TargetJobs (Deloitte posting); other cities via Gradcracker",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Technology",
-   "cities": [
-    "Manchester",
-    "London",
-    "Glasgow"
-   ],
-   "start": "Sep 2027",
-   "dl": "2026-12-17",
-   "dlNote": "Manchester posting closes 17 Dec 2026; Gradcracker lists Leeds/London/Glasgow as ongoing – may close early",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": "2:1",
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Minimum 2:1 in any degree discipline; must graduate by Sep 2027; UCAS/A-levels/GCSEs not stated",
-   "qual": "CISA or MSc in Digital and Business Risk Management",
-   "notes": "Hybrid. Separate application per city.",
-   "links": {
-    "Manchester": "https://targetjobs.co.uk/jobs/technology-it-audit-full-time-graduate-manchester-263223",
-    "London": "https://www.gradcracker.com/hub/301/deloitte/graduate-job/88442/graduate-it-audit",
-    "Glasgow": "https://www.gradcracker.com/hub/301/deloitte/graduate-job/88441/graduate-it-audit"
-   },
-   "checked": "2026-12-17"
-  },
-  {
    "id": "d15a-deloitte-enterprise-applications-erp-manchester",
    "emp": "Deloitte",
    "title": "Enterprise Applications Consulting - Enterprise Resource Planning - Manchester",
@@ -7520,7 +7483,7 @@
    "qual": "Professional registration / Chartership support",
    "notes": "24-month programme helping manufacturers with digitalisation, automation and sustainability; no visa sponsorship.",
    "links": {},
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "d15a-mtc-advanced-production-systems-liverpool",
@@ -7554,7 +7517,7 @@
    "qual": "None",
    "notes": "24-month programme rotating through machines, robotics & automation, mechatronics and control systems.",
    "links": {},
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "d15b-ofcom-policy-enforcement-research-manchester",
@@ -7588,7 +7551,7 @@
    "qual": "None",
    "notes": "Two-year rotational programme in Ofcom's nations/regional offices; the posting gives no start date (Ofcom's graduate page says intakes start in November). There's a separate London posting.",
    "links": {},
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "d15b-chubb-international-associate-program-manchester",
@@ -7759,7 +7722,7 @@
    "qual": "Chartered Engineer pathway (support towards professional registration)",
    "notes": "Security clearance and export-control checks apply; no visa sponsorship.",
    "links": {},
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "p16a-mtc-component-manufacturing-liverpool",
@@ -7793,7 +7756,7 @@
    "qual": "Chartered Engineer pathway (support towards professional registration)",
    "notes": "Security clearance and export-control checks apply; no visa sponsorship.",
    "links": {},
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "p16a-persimmon-graduate-management-trainee-leeds",
@@ -8835,7 +8798,7 @@
    "qual": "None",
    "notes": "Can be based in London or Peterborough.",
    "links": {},
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "christies-gtp",
@@ -8995,7 +8958,7 @@
    "qual": "Not stated",
    "notes": "Four six-month placements; assessment centres January 2027; must have UK right to work at point of application.",
    "links": {},
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "ofcom-fa",
@@ -9029,6 +8992,291 @@
    "notes": "Two-year graduate programme; candidates should want to pursue a chartered accountancy qualification.",
    "links": {},
    "checked": "2026-12-17"
+  },
+  {
+   "id": "d18a-bclp-training-contract-2028-29-london-manchester",
+   "emp": "Bryan Cave Leighton Paisner (BCLP)",
+   "title": "Training Contract 2028/29 (London and Manchester)",
+   "url": "https://trainee.bclplaw.com/opportunities/manchester",
+   "src": "BCLP trainee careers site",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Law",
+   "cities": [
+    "London",
+    "Manchester"
+   ],
+   "start": "2028 or 2029 (Training Contract 2028/29)",
+   "dl": "2027-05-31",
+   "dlNote": "Opened 19 October 2026; closes 31 May 2027",
+   "status": "open",
+   "salary": "£53,000 (London, year 1); Manchester not stated",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "No minimum grade requirements; any discipline; penultimate-year law or final-year non-law students and graduates",
+   "qual": "SQE",
+   "notes": "Law firms hire about two years ahead. Separate London and Manchester postings; induction at the London office. The FAQ also gives £55,000 as the London first-year salary.",
+   "checked": "2026-12-18",
+   "links": {
+    "London": "https://trainee.bclplaw.com/opportunities-london",
+    "Manchester": "https://trainee.bclplaw.com/opportunities/manchester"
+   },
+   "loc": null,
+   "why": null,
+   "rank": null
+  },
+  {
+   "id": "d18a-walker-morris-training-contract-2029-leeds",
+   "emp": "Walker Morris",
+   "title": "Training Contract 2029",
+   "url": "https://www.lawcareers.net/Solicitors/Detail.aspx?r=4864",
+   "src": "LawCareers.Net (firm profile); applications via walkermorris.grad.allhires.com",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Law",
+   "cities": [
+    "Leeds"
+   ],
+   "start": "2029",
+   "dl": "2026-12-31",
+   "dlNote": "",
+   "status": "open",
+   "salary": "£34,000",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "'Ideally 2.1' (not a stated minimum); A-levels/UCAS/GCSEs not stated",
+   "qual": "SQE (SQE and GDL/PGDL fees covered, £7,000 maintenance grant)",
+   "notes": "Law firms hire about two years ahead. Single Leeds office. Six four-month seats.",
+   "checked": "2026-12-18",
+   "links": {},
+   "loc": null,
+   "why": null,
+   "rank": null
+  },
+  {
+   "id": "d18a-stephenson-harwood-training-contract-2029-london",
+   "emp": "Stephenson Harwood",
+   "title": "London Training Contracts 2029",
+   "url": "https://targetjobs.co.uk/jobs/london-training-contracts-2029-259003",
+   "src": "TargetJobs",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Law",
+   "cities": [
+    "London"
+   ],
+   "start": "Mar or Sep 2029",
+   "dl": "2027-02-26",
+   "dlNote": "Closes 10:00 GMT",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Not stated (no degree, subject, A-level or GCSE requirements on the posting)",
+   "qual": "SQE",
+   "notes": "Law firms hire about two years ahead. Four six-month seats; possible international or client secondment.",
+   "checked": "2026-12-18",
+   "links": {},
+   "loc": null,
+   "why": null,
+   "rank": null
+  },
+  {
+   "id": "d18a-travers-smith-training-contract-2028-london",
+   "emp": "Travers Smith",
+   "title": "Training Contract September 2028",
+   "url": "https://www.brightnetwork.co.uk/graduate-jobs/travers-smith-llp/training-contract-september-2028",
+   "src": "Bright Network",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Law",
+   "cities": [
+    "London"
+   ],
+   "start": "Sep 2028",
+   "dl": "2027-01-15",
+   "dlNote": "Closes midday",
+   "status": "open",
+   "salary": "£55,000",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Law and non-law students/graduates past first year of study; no grade requirements stated",
+   "qual": "SQE",
+   "notes": "Law firms hire about two years ahead. Four seats including Corporate and a transactional seat; no chargeable-hours targets.",
+   "checked": "2026-12-18",
+   "links": {},
+   "loc": null,
+   "why": null,
+   "rank": null
+  },
+  {
+   "id": "d18a-pkf-littlejohn-audit-associate-fs-leeds",
+   "emp": "PKF Littlejohn",
+   "title": "Graduate Audit Associate (FS) 2027",
+   "url": "https://www.brightnetwork.co.uk/graduate-jobs/pkf-international/graduate-audit-associate-fs-leeds-2027-aqbd",
+   "src": "Bright Network",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Audit & accounting",
+   "cities": [
+    "Leeds"
+   ],
+   "start": "2027",
+   "dl": null,
+   "dlNote": "Rolling – may close early",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": "2:2",
+   "ucasMin": 112,
+   "alevels": "CCC",
+   "alevelSubject": null,
+   "gcseMaths": 6,
+   "gcseEnglish": 6,
+   "licence": false,
+   "reqText": "2:2 any subject; 112 UCAS from three A-levels A–C (excl. General Studies); GCSE Maths & English Language grade 6",
+   "qual": "ACA (plus CII exams)",
+   "notes": "Audits financial-services clients (insurers, funds, wealth managers). The posting gives no exact start date: the title says 2027, and another aggregator lists September 2027.",
+   "checked": "2026-12-18",
+   "links": {},
+   "loc": null,
+   "why": null,
+   "rank": null
+  },
+  {
+   "id": "d18a-ghd-graduate-data-consultant-london",
+   "emp": "GHD",
+   "title": "Graduate Data Consultant 2027",
+   "url": "https://www.brightnetwork.co.uk/graduate-jobs/ghd-group/graduate-data-consultant-london-2027-ao67",
+   "src": "Bright Network",
+   "disciplines": [
+    "computing",
+    "maths-physics",
+    "economics",
+    "social-sciences",
+    "engineering"
+   ],
+   "area": "Data & analytics",
+   "cities": [
+    "London"
+   ],
+   "start": "Sep 2027",
+   "dl": null,
+   "dlNote": "Rolling – may close early",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Degree in Data Science, Computer Science, Maths, Statistics, Economics, Geography, Engineering or Physics (or related); class not stated",
+   "qual": "None",
+   "notes": "GHD Advisory Data & Insights team; hybrid, about 3 office days a week in central London.",
+   "checked": "2026-12-18",
+   "links": {},
+   "loc": null,
+   "why": null,
+   "rank": null
+  },
+  {
+   "id": "d18c-jll-quantity-surveying-graduate-birmingham",
+   "emp": "JLL",
+   "title": "Quantity Surveying Graduate - Birmingham (September 2027 Start)",
+   "url": "https://targetjobs.co.uk/jobs/quantity-surveying-graduate-birmingham-september-2027-start-265035",
+   "src": "TargetJobs",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Property & construction",
+   "cities": [
+    "Birmingham"
+   ],
+   "start": "Sep 2027",
+   "dl": "2027-01-15",
+   "dlNote": "",
+   "status": "open",
+   "salary": "£29,000",
+   "degreeMin": "2:2",
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Minimum 2:2 (predicted or achieved) in any discipline; QS degree desirable not essential; UCAS/A-levels/GCSEs not stated",
+   "qual": "Chartered Quantity Surveyor (APC)",
+   "notes": "Permanent UK right to work required; no visa sponsorship. 2–3 year programme.",
+   "checked": "2026-12-18",
+   "links": {},
+   "loc": null,
+   "why": null,
+   "rank": null
+  },
+  {
+   "id": "d18c-jensen-hughes-graduate-fire-engineer-2027",
+   "emp": "Jensen Hughes",
+   "title": "Graduate Fire Engineer 2027",
+   "url": "https://www.brightnetwork.co.uk/graduate-jobs/jensen-hughes/graduate-fire-engineer-manchester-2027-aor5",
+   "src": "Bright Network",
+   "disciplines": [
+    "engineering",
+    "maths-physics"
+   ],
+   "area": "Engineering",
+   "cities": [
+    "Manchester",
+    "Birmingham"
+   ],
+   "start": "2027",
+   "dl": null,
+   "dlNote": "rolling – may close early",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Master's degree (completed in last two years or expected) in Fire Engineering, Mechanical, Aerospace/Aeronautical Engineering or Physics; class, UCAS, A-levels, GCSEs not stated",
+   "qual": "Chartered status via Institution of Fire Engineers (supported)",
+   "notes": "Master's required. Right to work in UK or Ireland needed. Separate postings per office.",
+   "checked": "2026-12-18",
+   "links": {
+    "Manchester": "https://www.brightnetwork.co.uk/graduate-jobs/jensen-hughes/graduate-fire-engineer-manchester-2027-aor5",
+    "Birmingham": "https://www.brightnetwork.co.uk/graduate-jobs/jensen-hughes/graduate-fire-engineer-birmingham-2027-aos9"
+   },
+   "loc": null,
+   "why": null,
+   "rank": null
   }
  ]
 }
