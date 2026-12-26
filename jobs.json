@@ -1,6 +1,6 @@
 {
  "app": "GradTrack 2027",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "roles": [
   {
    "id": "sc-spm",
@@ -10050,6 +10050,145 @@
    "notes": "Exceptional circumstances affecting grades considered.",
    "links": {},
    "checked": "2026-12-25"
+  },
+  {
+   "id": "d26b-schroders-banking-lending-trading-london",
+   "emp": "Schroders",
+   "title": "2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme",
+   "url": "https://targetjobs.co.uk/jobs/2027-banking-lending-trading-within-wealth-management-graduate-programme-267113",
+   "src": "TargetJobs (Schroders listing; no closing date shown, page updated 23 Dec 2026)",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Banking & markets",
+   "cities": [
+    "London"
+   ],
+   "start": "16 Sep 2027",
+   "dl": null,
+   "dlNote": "No closing date stated – listing live on TargetJobs (updated 23 Dec 2026); apply early",
+   "status": "open",
+   "salary": "£45,000",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Honours degree (or equivalent), graduating 2027 or recent graduate; any subject (Finance, Economics, Accounting, Maths, Engineering particularly welcomed); degree class, UCAS, A-levels, GCSEs not stated",
+   "qual": "Support towards CMAP, CFA, IMC, CAIA or ACT (role-dependent)",
+   "notes": "Rotations across Banking; Lending & Credit; Trading, Client Dealing & Portfolio Implementation; Investment Advisory. Assessment centre at the London office.",
+   "links": {},
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "d26c-mott-macdonald-flood-risk-specialist-2027",
+   "emp": "Mott MacDonald",
+   "title": "2027 UK Graduate Flood Risk and Water Resources Career Path: Flood Risk Specialist",
+   "url": "https://www.gradcracker.com/hub/3/mott-macdonald/graduate-job/84099/2027-uk-graduate-flood-risk-and-water-resources-career-path-flood-risk-specialist",
+   "src": "Gradcracker (Mott MacDonald listing, Job ID 17224); TargetJobs; Bright Network Liverpool listing shows rolling deadline",
+   "disciplines": [
+    "engineering",
+    "social-sciences"
+   ],
+   "area": "Engineering",
+   "cities": [
+    "Liverpool",
+    "Leeds",
+    "London",
+    "Manchester",
+    "Brighton",
+    "Bristol",
+    "Cambridge",
+    "Edinburgh",
+    "Glasgow",
+    "Sheffield"
+   ],
+   "start": "2027",
+   "dl": null,
+   "dlNote": "rolling – positions close once filled",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Bachelor's in Civil Engineering or Geography, obtained no earlier than 2025 or expected; less than 12 months' relevant experience (excluding placements); degree class, UCAS, GCSEs not stated",
+   "qual": "Professional institution membership/chartership support (annual subscription paid)",
+   "notes": "One application only per candidate across Mott MacDonald vacancies; no Skilled Worker visa sponsorship. Sister roles in the same path (Hydrologist, Hydrogeologist, Environmental Hydrologist, Water Quality Modeller) are posted separately.",
+   "links": {},
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "d26c-ramboll-graduate-engineer-tunnels-underground-space-2027",
+   "emp": "Ramboll",
+   "title": "Graduate Engineer - Tunnels & Underground Space 2027",
+   "url": "https://www.ramboll.com/en-gb/careers/d084bae5-6e6f-4505-79b1-08df5bf9d040",
+   "src": "Ramboll careers site (Leeds and London postings); Gradcracker",
+   "disciplines": [
+    "engineering",
+    "sciences"
+   ],
+   "area": "Engineering",
+   "cities": [
+    "Leeds",
+    "London"
+   ],
+   "start": "2027",
+   "dl": "2027-01-29",
+   "dlNote": "Employer pages say 29 Jan 2027; Gradcracker lists 21 Jan 2027 for Leeds",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Bachelor's or Master's in General, Civil/Structural or Geotechnical Engineering or Engineering Geology, obtained no earlier than 2026; degree class, UCAS, A-levels, GCSEs not stated",
+   "qual": "None",
+   "notes": "Must have indefinite right to live and work in the UK – no post-study or Skilled Worker sponsorship. CV plus two 150-word answers required; assessment centre Feb/early Mar.",
+   "links": {
+    "Leeds": "https://www.ramboll.com/en-gb/careers/d084bae5-6e6f-4505-79b1-08df5bf9d040",
+    "London": "https://www.ramboll.com/en-gb/careers/ba2b6e69-5737-49e6-f040-08df5cd990bb"
+   },
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "d26c-aecom-graduate-structural-engineer-manchester-2027",
+   "emp": "AECOM",
+   "title": "Graduate Structural Engineer (2027 start)",
+   "url": "https://www.gradcracker.com/hub/60/aecom/graduate-job/87941/graduate-structural-engineer-2027-start",
+   "src": "Gradcracker (AECOM listing, Job ID REF59915N)",
+   "disciplines": [
+    "engineering"
+   ],
+   "area": "Engineering",
+   "cities": [
+    "Manchester"
+   ],
+   "start": "2027",
+   "dl": null,
+   "dlNote": "rolling – CVs reviewed on receipt, apply early",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": null,
+   "ucasMin": null,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": null,
+   "gcseEnglish": null,
+   "licence": false,
+   "reqText": "Bachelor's in Civil Engineering (ideally 2:1) plus MSc in Civil/Structural Engineering, or integrated MEng in Civil Engineering (ICE/IStructE accredited Master's); UCAS, A-levels, GCSEs not stated",
+   "qual": "Chartered Engineer (CEng) pathway",
+   "notes": "Must be able to obtain BPSS and SC security clearance; permanent UK right to work, no sponsorship; Master's-level degree required.",
+   "links": {},
+   "checked": "2026-12-26"
   }
  ]
 }
