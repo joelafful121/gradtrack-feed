@@ -1,6 +1,6 @@
 {
  "app": "GradTrack 2027",
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "roles": [
   {
    "id": "sc-spm",
@@ -4255,7 +4255,11 @@
    ],
    "area": "Tax",
    "cities": [
-    "Birmingham"
+    "Birmingham",
+    "Leeds",
+    "Edinburgh",
+    "Milton Keynes",
+    "Nottingham"
    ],
    "start": "Sep 2027",
    "dl": "2026-12-31",
@@ -4272,8 +4276,14 @@
    "reqText": "2:1 (achieved or predicted); 112 UCAS from top three Level 3 quals; GCSE Maths & English Language grade 4/C; exceptional circumstances considered",
    "qual": "ACA / CTA",
    "notes": "Corporate Tax Reporting team; no tax knowledge needed before joining.",
-   "links": {},
-   "checked": "2026-12-29",
+   "links": {
+    "Birmingham": "https://targetjobs.co.uk/jobs/tax-tax-reporting-graduate-trainee-birmingham-september-2027-261293",
+    "Leeds": "https://targetjobs.co.uk/jobs/tax-tax-reporting-graduate-trainee-september-2027-258905",
+    "Edinburgh": "https://targetjobs.co.uk/jobs/tax-tax-reporting-graduate-trainee-september-2027-258905",
+    "Milton Keynes": "https://targetjobs.co.uk/jobs/tax-tax-reporting-graduate-trainee-september-2027-258905",
+    "Nottingham": "https://targetjobs.co.uk/jobs/tax-tax-reporting-graduate-trainee-september-2027-258905"
+   },
+   "checked": "2026-12-31",
    "loc": null,
    "why": null,
    "rank": null
@@ -4727,46 +4737,6 @@
    "notes": "Salaried route, no tuition fees; one-year full-time programme with Summer School 2-13 Aug 2027; must not already hold QTS.",
    "links": {},
    "checked": "2026-12-27",
-   "loc": null,
-   "why": null,
-   "rank": null
-  },
-  {
-   "id": "d06b-azets-forensic-accounting-graduate-2027",
-   "emp": "Azets",
-   "title": "Forensic Accounting Graduate, Manchester or Leeds, September 2027",
-   "url": "https://targetjobs.co.uk/jobs/forensic-accounting-graduate-manchester-or-leeds-september-2027-262057",
-   "src": "TargetJobs (Azets listing; separate London posting)",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Corporate finance",
-   "cities": [
-    "Leeds",
-    "Manchester",
-    "London"
-   ],
-   "start": "Sep 2027",
-   "dl": "2026-12-30",
-   "dlNote": "may close early if sufficient applications are received",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": "2:2",
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Minimum 2:2 degree (subject not stated); UCAS/A-levels Not stated; GCSEs Not stated; driving licence desirable",
-   "qual": "ACA",
-   "notes": "Forensic accounting (disputes, investigations, valuations); in person; must commute to chosen office – no relocation support; right to work in UK required from start.",
-   "links": {
-    "Leeds": "https://targetjobs.co.uk/jobs/forensic-accounting-graduate-manchester-or-leeds-september-2027-262057",
-    "Manchester": "https://targetjobs.co.uk/jobs/forensic-accounting-graduate-manchester-or-leeds-september-2027-262057",
-    "London": "https://targetjobs.co.uk/jobs/forensic-accounting-graduate-london-september-2027-262055"
-   },
-   "checked": "2026-12-29",
    "loc": null,
    "why": null,
    "rank": null
@@ -7822,68 +7792,6 @@
    "rank": null
   },
   {
-   "id": "d20a-azets-audit-graduate-leeds-2027",
-   "emp": "Azets",
-   "title": "Audit Graduate, Leeds, September 2027",
-   "url": "https://targetjobs.co.uk/jobs/audit-graduate-leeds-september-2027-262035",
-   "src": "TargetJobs",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Audit & accounting",
-   "cities": [
-    "Leeds"
-   ],
-   "start": "Sep 2027",
-   "dl": "2026-12-30",
-   "dlNote": "May close early if enough applications",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": "2:2",
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Minimum 2:2 degree; full UK driving licence desirable (not required); right to work in UK from start",
-   "qual": "ACA",
-   "notes": "In-person role; Azets offers no relocation support.",
-   "links": {},
-   "checked": "2026-12-29"
-  },
-  {
-   "id": "d20a-azets-tax-graduate-birmingham-2027",
-   "emp": "Azets",
-   "title": "Tax Graduate, Birmingham, September 2027",
-   "url": "https://targetjobs.co.uk/jobs/tax-graduate-birmingham-september-2027-262085",
-   "src": "TargetJobs",
-   "disciplines": [
-    "any"
-   ],
-   "area": "Tax",
-   "cities": [
-    "Birmingham"
-   ],
-   "start": "Sep 2027",
-   "dl": "2026-12-30",
-   "dlNote": "May close early if enough applications",
-   "status": "open",
-   "salary": "Not stated",
-   "degreeMin": "2:2",
-   "ucasMin": null,
-   "alevels": null,
-   "alevelSubject": null,
-   "gcseMaths": null,
-   "gcseEnglish": null,
-   "licence": false,
-   "reqText": "Minimum 2:2 degree; full UK driving licence desirable (not required); right to work in UK from start",
-   "qual": "ATT (with possible progression to CTA)",
-   "notes": "In-person role; Azets offers no relocation support.",
-   "links": {},
-   "checked": "2026-12-29"
-  },
-  {
    "id": "d20a-dains-rotational-tax-graduate-birmingham-2027",
    "emp": "Dains",
    "title": "Rotational Tax Graduate 2027",
@@ -10400,6 +10308,142 @@
    "notes": "Law firms hire about two years ahead. Applications open 1 Nov 2026 – 31 Jan 2027.",
    "checked": "2026-12-29",
    "links": {}
+  },
+  {
+   "id": "b-forvis-mazars-audit-mid-market-graduate-2027-multi",
+   "emp": "Forvis Mazars",
+   "title": "Audit - Mid Market - Graduate - September 2027",
+   "url": "https://targetjobs.co.uk/jobs/audit-mid-market-graduate-september-2027-258895",
+   "src": "TargetJobs (Forvis Mazars listing)",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Audit & accounting",
+   "cities": [
+    "Leeds",
+    "Manchester",
+    "Bristol",
+    "Edinburgh",
+    "Glasgow",
+    "Nottingham",
+    "Poole",
+    "Sutton"
+   ],
+   "start": "Sep 2027",
+   "dl": "2027-01-25",
+   "dlNote": "Listing has a 'view all locations' link, so more offices may be included",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": "2:1",
+   "ucasMin": 112,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": 4,
+   "gcseEnglish": 4,
+   "licence": false,
+   "reqText": "2:1 (achieved or predicted), no subject stated; 112 UCAS from top three A-levels/BTECs/Highers; GCSE Maths & English Language grade 4/C; no prior audit experience needed",
+   "qual": "ACA",
+   "notes": "In-person role in the Mid Market audit team; funded ACA study; extenuating circumstances considered if explained in the application.",
+   "links": {},
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "b-forvis-mazars-audit-public-sector-graduate-2027-multi",
+   "emp": "Forvis Mazars",
+   "title": "Audit - Public Sector - Graduate - September 2027",
+   "url": "https://targetjobs.co.uk/jobs/audit-public-sector-graduate-september-2027-258897",
+   "src": "TargetJobs (Forvis Mazars listing)",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Audit & accounting",
+   "cities": [
+    "Leeds",
+    "Manchester",
+    "Edinburgh",
+    "Glasgow",
+    "Nottingham",
+    "Newcastle upon Tyne"
+   ],
+   "start": "Sep 2027",
+   "dl": "2027-01-25",
+   "dlNote": "Listing has a 'view all locations' link, so more offices may be included",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": "2:1",
+   "ucasMin": 112,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": 4,
+   "gcseEnglish": 4,
+   "licence": false,
+   "reqText": "2:1 (achieved or predicted), no subject stated; 112 UCAS from top three A-levels/BTECs/Highers; GCSE Maths & English Language grade 4/C; no prior audit experience needed",
+   "qual": "ACA",
+   "notes": "In-person role auditing public-sector bodies; funded ACA study; extenuating circumstances considered if explained in the application.",
+   "links": {},
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "b-forvis-mazars-audit-data-transformation-manchester-2027",
+   "emp": "Forvis Mazars",
+   "title": "Audit - Data Transformation - Graduate - Manchester - September 2027",
+   "url": "https://targetjobs.co.uk/jobs/audit-data-transformation-graduate-manchester-september-2027-253109",
+   "src": "TargetJobs (Forvis Mazars listing)",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Data & analytics",
+   "cities": [
+    "Manchester"
+   ],
+   "start": "Sep 2027",
+   "dl": "2027-01-23",
+   "dlNote": "",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": "2:1",
+   "ucasMin": 112,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": 4,
+   "gcseEnglish": 4,
+   "licence": false,
+   "reqText": "2:1 (achieved or predicted), no subject stated; 112 UCAS from top three A-levels/BTECs/Highers; GCSE Maths & English Language grade 4/C; no prior audit experience needed",
+   "qual": "ACA",
+   "notes": "Builds data analytics tools for audit teams and analyses client data while supporting live audits; in person in Manchester; funded ACA Certificate Level study.",
+   "links": {},
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "b-forvis-mazars-tax-dispute-resolutions-leeds-2027",
+   "emp": "Forvis Mazars",
+   "title": "Tax - Tax Dispute Resolutions Graduate Trainee - Leeds - September 2027",
+   "url": "https://targetjobs.co.uk/jobs/tax-tax-dispute-resolutions-graduate-trainee-leeds-september-2027-253147",
+   "src": "TargetJobs (Forvis Mazars listing)",
+   "disciplines": [
+    "any"
+   ],
+   "area": "Tax",
+   "cities": [
+    "Leeds"
+   ],
+   "start": "Sep 2027",
+   "dl": "2027-01-23",
+   "dlNote": "",
+   "status": "open",
+   "salary": "Not stated",
+   "degreeMin": "2:1",
+   "ucasMin": 112,
+   "alevels": null,
+   "alevelSubject": null,
+   "gcseMaths": 4,
+   "gcseEnglish": 4,
+   "licence": false,
+   "reqText": "2:1 (achieved or predicted), no subject stated; 112 UCAS from top three A-levels/BTECs/Highers; GCSE Maths & English Language grade 4/C; no tax knowledge needed",
+   "qual": "ATT/CTA",
+   "notes": "Leeds-only role in the tax dispute resolution team; funded ATT/CTA study.",
+   "links": {},
+   "checked": "2026-12-31"
   }
  ]
 }
